@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Moving from Ukigami 8">
+<title>Moving from Ukigami 8</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Moving from Ukigami 8</p>
+<h1>Moving from Ukigami 8</h1>
+
+<p>You can import the formatting sets, stock, and check items you made in Ukigami 8 into Ukigami 9. You choose which items to import.</p>
+
+<h2>Importing</h2>
+<ol class="steps">
+  <li>Choose Ukigami 9 &gt; Import Ukigami 8 Settings... A list of items that can be imported appears.</li>
+  <li>Select the items you want to import. Use the checkbox of a category such as Formatting Sets to select all of its items at once.</li>
+  <li>Click Import Selected Items.</li>
+</ol>
+<ul>
+  <li>Opening the window doesn’t import anything. At first, all items are deselected.</li>
+  <li>You can import at any time, as many times as you like. When you open Ukigami 9 for the first time and Ukigami 8 settings are found, a message tells you so, but you don’t need to import right away.</li>
+  <li>Items that already exist in Ukigami 9 appear dimmed and can’t be selected. Whether an item already exists is determined by kind:
+    <ul>
+      <li>Formatting sets: one with the same name.</li>
+      <li>Stock: one whose name, find and replace contents, and so on are all the same.</li>
+      <li>Check items: one with the same name and regular expression.</li>
+    </ul>
+  </li>
+</ul>
+<div class="note">
+  <strong>Note</strong>
+  If no Ukigami 8 settings are found, Import Ukigami 8 Settings... doesn’t appear in the menu. Ukigami 8 settings need to be in “Library/Application Support/monokano/Ukigami8” in your home folder.
+</div>
+
+<h2>Where imported items go</h2>
+<dl>
+  <dt>Formatting sets</dt>
+  <dd>Go into the folder “Ukigami 8 Formatting Sets” in the Formatting panel’s sidebar. Recent changes that weren’t saved in Ukigami 8 are carried over as unsaved changes. Formatting sets with the same name as one in Ukigami 9 can’t be imported.</dd>
+  <dt>Stock</dt>
+  <dd>Goes into the folder “Ukigami 8 Formatting Items” in the Formatting Items tab of the Stock panel.</dd>
+  <dt>Check items</dt>
+  <dd>Check items you created go into the folder “Ukigami 8 Check Items” in the Check Items tab of the Stock panel. Check items that came with Ukigami 8 aren’t imported.</dd>
+</dl>
+<p>If a folder with the same name already exists, items are added to that folder.</p>
+
+<h2>Automatic regular expression fixes</h2>
+<p>The regular expression engine in Ukigami 9 (PCRE2) is stricter in some ways than the one in Ukigami 8. For example, a hyphen placed right after <code>\d</code> or similar inside a character set, as in <code>[\d-a]</code>, was treated as a literal hyphen in Ukigami 8 but is an error in Ukigami 9.</p>
+<p>When importing, such hyphens are automatically rewritten as <code>\-</code> so they work without changing their meaning.</p>
+<p><code>\0</code> in replacement fields is also rewritten. In Ukigami 8, <code>\0</code> meant the whole match, but in Ukigami 9 it becomes a different, invisible character (U+0000). When importing, it is rewritten as <code>$0</code>, which has the same meaning (<a href="04_find.html">Find Panel</a>).</p>
+<p>When regular expressions will be rewritten, the import window shows how many.</p>
+</body>
+</html>

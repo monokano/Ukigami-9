@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Find Panel">
+<title>Find Panel</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Find Panel</p>
+<h1>Find Panel</h1>
+
+<p>The Find panel is for finding and replacing text in a document. Choose Edit &gt; Find &gt; Find... (<kbd>⌘F</kbd>) to open the panel. Find and replace work on the frontmost document.</p>
+
+<h2>The Find panel</h2>
+<p>Enter the text to find in the upper field and the replacement text in the lower field. Both fields accept multiple lines, and invisible characters such as spaces and tabs are always shown as symbols.</p>
+<p>When you search, all matches are highlighted in yellow and the rest of the text is dimmed. The panel shows the count and position, such as “Match 3 of 12”. This display disappears when you edit the text or press <kbd>esc</kbd>.</p>
+
+<h3>Options</h3>
+<dl>
+  <dt>Regular Expression</dt>
+  <dd>When on, the find and replacement fields are treated as regular expressions. When off, the text you enter is searched for as is, and the replacement field is used literally. On by default.</dd>
+  <dt>Ignore Case</dt>
+  <dd>Search without distinguishing uppercase and lowercase letters.</dd>
+  <dt>Wrap Around</dt>
+  <dd>After reaching the end of the document, continue searching from the beginning. On by default.</dd>
+  <dt>In Selection Only</dt>
+  <dd>Limit find and replace to the selection in the text.</dd>
+</dl>
+
+<h3>Buttons</h3>
+<dl>
+  <dt>Next / Previous</dt>
+  <dd>Select the next (previous) match.</dd>
+  <dt>Replace</dt>
+  <dd>Replace the match selected with Next or Previous. If the selected text isn’t a match, nothing is replaced and the next match is selected.</dd>
+  <dt>Replace &amp; Find Next</dt>
+  <dd>Replace in the same way as Replace, then select the next match.</dd>
+  <dt>Replace All</dt>
+  <dd>Replace all matches at once. The number of replacements is shown.</dd>
+</dl>
+
+<h3>Menu commands</h3>
+<dl>
+  <dt>Find Next <kbd>⌘G</kbd> / Find Previous <kbd>⇧⌘G</kbd></dt>
+  <dd>Select the next (previous) match for the contents of the find field. This works even when the Find panel isn’t shown.</dd>
+  <dt>Use Selection for Find <kbd>⌘E</kbd></dt>
+  <dd>Put the text selected in the document into the find field. This works even when the Find panel isn’t shown.</dd>
+</dl>
+
+<h2>Regular expressions</h2>
+<p>Ukigami uses PCRE2 as its regular expression engine. You can enter regular expression syntax from the menu of the “@” button (Insert Pattern) at the right of each field. The menu lists syntax for character classes, repetition, positions, groups, lookaround, special characters, and Unicode, with descriptions. The “@” button is available only when Regular Expression is on.</p>
+
+<h3>Rules specific to Ukigami</h3>
+<ul>
+  <li><code>\d</code>, <code>\w</code>, and <code>\s</code> match only characters in the ASCII range. For example, <code>\d</code> matches only the halfwidth digits 0–9, not fullwidth digits. To include fullwidth characters, use a character set (such as <code>[0-9０-９]</code>) or a Unicode property (<code>\p{…}</code>).</li>
+  <li><code>^</code> and <code>$</code> match the beginning and end of each line. Lines are separated by CR, LF, and CRLF line breaks. <code>\R</code> also matches only CR, LF, and CRLF.</li>
+  <li>You can also specify a character by its codepoint, such as <code>\x{3000}</code>.</li>
+</ul>
+
+<h3>Syntax in the replacement field</h3>
+<dl>
+  <dt><code>$0</code>, <code>$1</code>, <code>$2</code>, and so on</dt>
+  <dd>The whole match, or the text matched by group 1 and later. For compatibility with the older PCRE (Ukigami 8), <code>\1</code>, <code>\2</code>, and so on can be used with the same meaning as <code>$1</code>, <code>$2</code>, and so on.</dd>
+  <dt><code>${name}</code></dt>
+  <dd>The text matched by a named group.</dd>
+  <dt><code>\U</code>, <code>\L</code>, <code>\E</code></dt>
+  <dd>Make the following letters uppercase (lowercase). <code>\E</code> ends the change.</dd>
+  <dt><code>\t</code>, <code>\n</code>, <code>\r</code></dt>
+  <dd>Tab, LF, CR.</dd>
+  <dt><code>$$</code>, <code>\\</code></dt>
+  <dd>A literal “$” or “\”.</dd>
+</dl>
+<p>If a regular expression contains an error, the panel shows what is wrong.</p>
+<div class="note">
+  <strong>Note</strong>
+  Regular expressions in the find and replacement fields are shown in color. To turn the coloring off, turn off “Color regular expressions” in the Tools pane of Settings.
+</div>
+
+<h2>History and stock</h2>
+<p>The two buttons at the upper right of the find field let you recall previous searches and saved find-and-replace pairs.</p>
+<dl>
+  <dt>Menu button</dt>
+  <dd>
+    <ul>
+      <li><strong>Stock (Formatting Items)</strong>: Choose a find-and-replace pair saved in the Stock panel to load it into the find and replacement fields. Perl items can’t be used in the Find panel, so they can’t be chosen.</li>
+      <li><strong>Save to Stock...</strong>: Save the current contents of the find and replacement fields to the Stock panel.</li>
+      <li><strong>Add to Formatting Set...</strong>: Add the current contents of the find and replacement fields to the formatting set selected in the Formatting panel. Available when the Formatting panel is open and a formatting set is selected.</li>
+    </ul>
+  </dd>
+  <dt>Clock button</dt>
+  <dd>Lists the 20 most recent find-and-replace pairs; choose one to restore the fields and options. Choose Clear History to empty the list.</dd>
+</dl>
+<p>For the stock, see <a href="07_stock.html">Stock Panel</a>. For formatting sets, see <a href="05_formatting.html">Formatting Panel</a>.</p>
+
+<h2>Font of the find and replacement fields</h2>
+<p>Use the “…” button at the lower right of the panel to set the font of the find and replacement fields. This setting is separate from the theme, and the typeface is also used for the entry fields where you edit formatting items and check items. The font size applies only to the Find panel; you can also change it with View &gt; Larger and Smaller while the insertion point is in a field.</p>
+</body>
+</html>

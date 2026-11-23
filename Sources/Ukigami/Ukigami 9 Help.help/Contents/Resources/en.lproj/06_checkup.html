@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Checkup Panel">
+<title>Checkup Panel</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Checkup Panel</p>
+<h1>Checkup Panel</h1>
+
+<p>The Checkup panel finds characters in the text that are hard to notice just by looking. Choose Tools &gt; Checkup Panel (<kbd>⌘1</kbd>) to open it.</p>
+<p>Each condition for the characters to find is called a “check item.” Check items are written as regular expressions, and you can create your own. Check items that come with Ukigami are called “built-in check items.” Examples include Zero Width Character, Emoji Variation Selector, and CJK Compatibility Ideograph.</p>
+<p>A combination of check items is saved with a name as a “checklist.” If you create checklists to suit your work, you can check manuscripts from the same viewpoints every time just by choosing a checklist and running a check.</p>
+
+<ul class="toc">
+  <li>
+    <a href="06_checkup_items.html">Editing Check Items
+      <span class="desc">Adding, creating, reordering, and removing check items</span>
+    </a>
+  </li>
+  <li>
+    <a href="06_checkup_lists.html">Managing Checklists
+      <span class="desc">Saving changes, creating checklists, folders, exporting and importing</span>
+    </a>
+  </li>
+</ul>
+
+<h2>The panel</h2>
+<p>The left side of the panel is called the “sidebar,” and the right side the “main area.”</p>
+<dl>
+  <dt>Sidebar</dt>
+  <dd>Lists your checklists. Use the sidebar button at the upper left of the main area to show or hide it.</dd>
+  <dt>Main area</dt>
+  <dd>Shows the contents of the checklist selected in the sidebar.</dd>
+</dl>
+<p>From top to bottom, the main area contains the following.</p>
+<dl>
+  <dt>Selection and Check</dt>
+  <dd>The button that starts a check, and a checkbox that limits it to the selection.</dd>
+  <dt>The checklist name and the Library button</dt>
+  <dd>The name of the selected checklist. When the sidebar is hidden, it becomes a pop-up menu where you can choose a checklist. The Library button <img class="icon" src="../shared/icons/plus.rectangle.png" alt=""> on the right opens the library for adding check items.</dd>
+  <dt>List of check items and results</dt>
+  <dd>The check items in the checklist. Check items that are unchecked aren’t searched for. After a check, the characters found appear under each check item.</dd>
+  <dt>Codepoints in Selection and Delete Only the Detected Character</dt>
+  <dd>You can select a found character in the Checkup panel, and its codepoint is shown here. Delete Only the Detected Character is described <a href="#delete">below</a>.</dd>
+  <dt>“+”, “−”, and “…” at the bottom</dt>
+  <dd>Buttons for adding, removing, and duplicating check items.</dd>
+</dl>
+
+<h2>Running a check</h2>
+<ol class="steps">
+  <li>Bring the document you want to examine to the front.</li>
+  <li>In the Checkup panel, choose a checklist.</li>
+  <li>Click Check.</li>
+</ol>
+<p>You can also run a check with Tools &gt; Run Check (<kbd>⇧⌘R</kbd>). Like Run Formatting in the Formatting panel, it is available only while the Checkup panel is shown.</p>
+<div class="note">
+  <strong>Note</strong>
+  Opening the panel doesn’t start a check by itself. This prevents waits of unknown length with large documents. If you want a check to run automatically when the panel opens, turn on “Detect automatically when the panel opens” in the Tools pane of Settings.
+</div>
+
+<h3>Viewing the results</h3>
+<ul>
+  <li>The number of matches appears at the right end of each check item. Check items with no matches show “0.”</li>
+  <li>Check items with only a few matches open automatically, listing each match. Each row shows the position from the beginning of the text and the codepoints. You can change how many matches are expanded with “Expand detected items” in the Tools pane of Settings.</li>
+  <li>Select a check item row to highlight all of its matches in the text.</li>
+  <li>Select a match row to select that character in the text and scroll it into view.</li>
+</ul>
+
+<h3>Fixing what was found</h3>
+<p>Select a result row to jump to the spot in the text, then fix it directly in the text. When you edit the text, the list of results updates to match. Fixed characters disappear from the list, and the positions of later results follow along without shifting, so you can fix them from top to bottom.</p>
+
+<h3 id="delete">Delete Only the Detected Character</h3>
+<p>Characters inside emoji or combining character sequences (such as variation selectors and zero-width joiners) can’t be selected on their own in the text. Trying to select one selects the whole emoji or combining character sequence.</p>
+<p>When such a character is found, select its result row and click Delete Only the Detected Character. Only the detected character is removed from the selection.</p>
+<div class="note">
+  <strong>Note</strong>
+  This button isn’t available for characters you can select and delete on their own.
+</div>
+
+<h3>Checking only the selection</h3>
+<p>If you select the Selection checkbox before checking, only the part selected in the text is examined. This setting is shared with the Selection checkbox in the Formatting panel.</p>
+
+<h3>Composing combining character sequences</h3>
+<p>By default, before a check starts, combining character sequences in the text that can be composed into a single character are composed. If you don’t want them composed, turn off “Compose combining character sequences when possible while checking” in the Tools pane of Settings.</p>
+
+<h2>Checking automatically</h2>
+<dl>
+  <dt>When opening a file</dt>
+  <dd>If you turn on “Check for specific characters” in the Open pane of Settings, the whole text is checked when you open a file, and the Checkup panel is shown if anything is found. You can also choose which checklist to use in Settings.</dd>
+  <dt>During formatting</dt>
+  <dd>If a formatting set contains a “Checkup Warning Characters” formatting item, a check runs at that point, and the Checkup panel is shown if anything is found (<a href="05_formatting_types.html">Types of Formatting Items</a>). Putting it at the end of the formatting set works well.</dd>
+</dl>
+</body>
+</html>

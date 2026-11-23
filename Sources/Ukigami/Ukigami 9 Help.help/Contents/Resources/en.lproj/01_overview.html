@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="About Ukigami">
+<title>About Ukigami</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › About Ukigami</p>
+<h1>About Ukigami</h1>
+
+<h2>What the app does</h2>
+<p>Ukigami is a plain text editor built for desktop publishing work. It is designed for tasks such as cleaning up manuscripts during production in InDesign and similar apps, and checking text exported from various apps.</p>
+<p>It handles only plain text, with no formatting. In exchange, it provides features for working with the characters themselves precisely.</p>
+<ul>
+  <li><strong>Formatting</strong>: Register find-and-replace operations and other processing, and run them all at once. You can clean up a manuscript with the same steps every time.</li>
+  <li><strong>Checkup</strong>: Find characters that are hard to notice just by looking, such as variation selectors and confusable characters.</li>
+  <li><strong>Encodings and line endings</strong>: Detect and display a file’s encoding and line endings, and tell you in advance when saving will change them.</li>
+  <li><strong>Working with DTP apps</strong>: Copy text just by selecting it, and keep the window floating above other apps, to make going back and forth with your layout app easier.</li>
+</ul>
+
+<h2>The window</h2>
+
+<h3>Document window</h3>
+<p>This is where you edit text. Line numbers appear on the left edge and the status bar along the bottom. You can turn line numbers and invisible characters on and off from the View menu.</p>
+
+<h3>Status bar</h3>
+<dl>
+  <dt>Character count (left)</dt>
+  <dd>Shows the number of characters in the document, counted in codepoints. Click it to see details such as the number of lines and the number of selected characters. You can also enter a line number here to go to that line.</dd>
+  <dt>Encoding and line endings (right)</dt>
+  <dd>Shows the file’s encoding and line endings, such as “UTF-8 / LF”. If saving next time will change them, it shows the before and after, such as “CP932 (Windows) → UTF-8”. Click it to see details. For more information, see <a href="03_encoding.html">Encodings and Line Endings</a>.</dd>
+  <dt>Font size</dt>
+  <dd>Appears only while you have made the text larger or smaller from the View menu, and shows the current font size.</dd>
+</dl>
+
+<h3>Panels</h3>
+<p>Features such as find and formatting are used in small windows (panels) separate from the document window. You open each panel from the Edit menu or the Tools menu.</p>
+<dl>
+  <dt>Find panel <kbd>⌘F</kbd></dt>
+  <dd>Find and replace text. Regular expressions are supported. → <a href="04_find.html">Find Panel</a></dd>
+  <dt>Formatting panel <kbd>⌘0</kbd></dt>
+  <dd>Run registered processing all at once. → <a href="05_formatting.html">Formatting Panel</a></dd>
+  <dt>Checkup panel <kbd>⌘1</kbd></dt>
+  <dd>Find characters that are hard to spot. → <a href="06_checkup.html">Checkup Panel</a></dd>
+  <dt>Stock panel <kbd>⌘2</kbd></dt>
+  <dd>Keep the formatting items and check items you create. → <a href="07_stock.html">Stock Panel</a></dd>
+  <dt>Codepoint panel <kbd>⌘U</kbd></dt>
+  <dd>Look up the codepoints of characters. → <a href="09_codepoint.html">Codepoint Panel</a></dd>
+  <dt>Encoding Compatibility panel</dt>
+  <dd>Find characters that can’t be saved in encodings such as CP932. → <a href="03_encoding.html">Encodings and Line Endings</a></dd>
+</dl>
+</body>
+</html>

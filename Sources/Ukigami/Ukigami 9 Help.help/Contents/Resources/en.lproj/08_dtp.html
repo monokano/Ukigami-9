@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Working with DTP Apps">
+<title>Working with DTP Apps</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Working with DTP Apps</p>
+<h1>Working with DTP Apps</h1>
+
+<p>For copying and pasting a cleaned-up manuscript into a DTP app such as InDesign bit by bit, over and over, Ukigami has these four features.</p>
+<dl>
+  <dt>Floating</dt>
+  <dd>Keep the Ukigami window floating above other apps.</dd>
+  <dt>Copy on Select</dt>
+  <dd>Copy text to the clipboard just by selecting it.</dd>
+  <dt>Trim Clipboard Text</dt>
+  <dd>Remove spaces and line breaks from the beginning and end of the text on the clipboard.</dd>
+  <dt>Warn If Clipboard Text Is Trimmable</dt>
+  <dd>Show a warning when copied text starts or ends with whitespace or a line break.</dd>
+</dl>
+<p>By combining Floating and Copy on Select, you can keep the DTP app in front while you select in Ukigami and paste, over and over.</p>
+
+<h2>Floating</h2>
+<p>Choose Tools &gt; Floating (<kbd>⇧⌘U</kbd>) to keep the frontmost document window above the windows of other apps. The Ukigami window stays visible even when you switch to your DTP app.</p>
+<ul>
+  <li>You can also turn it on and off with the pin button at the right end of the window’s title bar.</li>
+  <li>While floating, the pin button uses the accent color and a thin line appears along the bottom of the title bar.</li>
+  <li>This is a per-window setting. Newly opened windows always start with it off.</li>
+</ul>
+
+<h2>Copy on Select</h2>
+<p>When Tools &gt; Copy on Select (<kbd>⇧⌘C</kbd>) is on, the text is copied to the clipboard each time you select it. There is no need to press <kbd>⌘C</kbd>.</p>
+<ul>
+  <li>When you select with the mouse, the text is copied when you release the button. When you select with the keyboard, it is copied shortly after you stop.</li>
+  <li>When the text is copied, the selection briefly changes color to let you know.</li>
+  <li>You can also turn it on and off with the clipboard button to the left of the pin at the right end of the window’s title bar. It uses the accent color when on.</li>
+  <li>This is a per-window setting. Newly opened windows always start with it off.</li>
+</ul>
+<div class="note">
+  <strong>Tip</strong>
+  Hold down <kbd>option</kbd> while selecting to reverse the behavior just once: nothing is copied when it is on, and the selection is copied when it is off.
+</div>
+<div class="warning">
+  <strong>Important</strong>
+  While Copy on Select is on, the clipboard contents are replaced every time you select. If you want to paste something copied in another app into Ukigami, turn off Copy on Select first, or hold down <kbd>option</kbd> while selecting.
+</div>
+
+<h3>Example workflow</h3>
+<ol class="steps">
+  <li>Open the manuscript in Ukigami and turn on Floating and Copy on Select.</li>
+  <li>Place the Ukigami window beside or above the DTP app’s window.</li>
+  <li>In Ukigami, select the part you want to flow in. It is copied as soon as you select it.</li>
+  <li>Click the text frame in the DTP app and paste.</li>
+  <li>Repeat steps 3 and 4.</li>
+</ol>
+
+<h2>Trim Clipboard Text</h2>
+<p>Choose Tools &gt; Trim Clipboard Text (<kbd>⌘D</kbd>) to remove spaces and line breaks from the beginning and end of the text on the clipboard. This prevents extra spaces and line breaks from being pasted.</p>
+<ul>
+  <li>It removes runs of whitespace (Latin spaces, fullwidth spaces, tabs, zero-width spaces, and so on) and line breaks at the beginning and end. Spaces and line breaks in the middle are kept.</li>
+  <li>The document isn’t changed. Only the clipboard contents change.</li>
+</ul>
+
+<h2>Warn If Clipboard Text Is Trimmable</h2>
+<p>Choose Tools &gt; Warn If Clipboard Text Is Trimmable (<kbd>⇧⌘D</kbd>) to turn on the warning. When you copy or cut in an editor window and the text placed on the clipboard starts or ends with whitespace or a line break, a warning appears. The same applies to text copied with Copy on Select.</p>
+<ul>
+  <li>Click the Delete button or press <kbd>Return</kbd> to remove the whitespace and line breaks from the beginning and end of the text on the clipboard and close the warning. Trimming with <kbd>⌘D</kbd> also closes the warning. The document isn’t changed.</li>
+  <li>No warning appears if the text contains only whitespace and line breaks.</li>
+  <li>To turn the warning off, choose the same menu item again. Off by default.</li>
+</ul>
+</body>
+</html>

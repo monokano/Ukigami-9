@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ver＝Xojo 版スキーマのバージョン（読み込みの互換用）。
+
+     ⚠️ **defaultsRevision はステップ254（v5・2026-08-13）で廃止された**＝コピーモデルでは
+     各チェックリストが項目の独立コピーを持つため、同梱の改訂は**ライブラリ面のカタログに
+     現れるだけ**で既存リストへは配られない（`CheckupStore.syncDefaultItems` は削除済み。
+     属性は読み込み時に無視される）。値 7 は当時の記録として残してあるだけ＝**上げても何も起きない。**
+     → **既定項目を直しても既存ユーザーには自動で届かない。**ライブラリからリストへ入れ直すか、
+     `Checkup.json` を削除して起動してもらう（この点は整形セットと同じ性質）。
+
+     <folder> はトップレベルにのみ置ける（入れ子にしない＝CheckupFolder の仕様）。
+     name は**内部名**で、表示名は CheckupStore.localizedDefaultFolderName で引く。
+     項目の表示名は `CheckupItem.localizedName(for:)`（内部名 → xcstrings キー）で引くので、
+     **項目を足したらそちらにも case を足すこと**（忘れると内部名が英語のまま UI に出る）。
+
+     **並びは XML のとおりカタログに出る**（v4 までの「新しい項目は末尾に足す」制約は
+     defaultsRevision と一緒に消えた）＝意味のまとまりで置いてよい。
+     ⚠️ **現在の並びは 2026-08-13（ステップ256 追記1）にユーザーが実機の一覧で確定したもの**
+     ＝勝手に組み替えない。とくに「分離した濁点・半濁点」は半角カナの直後、
+     「和欧間の欧文スペース」→「和字間の欧文スペース」（257 で追加・この順）→「！？直後に全角スペースなし」
+     （2026-10-24 追加）は <folder> の**前**（＝一覧の最後が文字体系の3種になる）。 -->
+<checkup ver="1" defaultsRevision="7">
+  <item name="ControlCharacters" regex="[\x{0000}-\x{0008}\x{000B}\x{000C}\x{000E}-\x{001F}\x{007F}-\x{009F}\x{2028}\x{2029}]" default="1" use="1"/>
+  <item name="CombiningCharacters" regex="\p{M}" default="1" use="1"/>
+  <!-- ゼロ幅文字＝Unicode の書式文字（General_Category=Cf）。旧版は個別に列挙していたが
+       00AD(SOFT HYPHEN)・0600-0605・061C・06DD・070F・0890-0891・08E2・110CD・13430-1343F が
+       抜けていた（2026-07-31）。列挙をやめて \p{Cf} にする＝将来 Unicode に追加された
+       書式文字にも自動で追随する（他の既定項目の \p{M}・\p{Co} と同じ流儀）。 -->
+  <item name="ZeroWidthCharacters" regex="\p{Cf}" default="1" use="1"/>
+  <item name="EmojiModifiers" regex="[\x{1F3FB}-\x{1F3FF}]" default="1" use="1"/>
+  <!-- 絵文字異体字セレクタ＝VS15(FE0E＝テキスト表示)・VS16(FE0F＝絵文字表示)。浮紙8 には無い新設項目
+       （リビジョン3・2026-07-31）。CJK の異体字セレクタ（FE00-FE0D）や IVS（E0100-E01EF）は
+       正当な字形指定なので含めない。 -->
+  <item name="EmojiVariationSelector" regex="[\x{FE0E}\x{FE0F}]" default="1" use="1"/>
+  <item name="RegionalIndicatorSymbol" regex="[\x{1F1E6}-\x{1F1FF}]" default="1" use="1"/>
+  <!-- 縦組用約物（ステップ256・2026-08-13）。CJK Compatibility Forms の縦書き用字形33字
+       ＝FE10-FE19（句読点・感嘆符等10字）／FE30-FE44（ダッシュ・括弧類21字）／FE47・FE48（角括弧2字）。
+       範囲が3つに割れるのは間の FE45・FE46（ゴマ点 ﹅﹆）が縦書き専用字形ではないため。
+       **3字以上の連続だけ範囲指定し、隣接2字は個別に列挙する**（FE0E/FE0F・FA25/FA26 と同じ流儀。
+       2026-08-13 ユーザー確定）。
+       **文字集合は FormattingTables.punctuationVertical と完全一致**（順序も同じ）＝整形
+       「約物　縦組用約物を解決」と、環境設定の「チェック時に縦組用約物を解決する」（ステップ255）が
+       解決する字と過不足なく同じ。**片方を直したら必ず両方直すこと。**
+       ⚠️ 「チェック時に…解決する」が ON（既定）の間は走査前に解決されるのでヒットしない
+       ＝検出したいときは設定を OFF にする（仕様 §3.5）。
+       置き場所は「CJK部首補助／康煕部首」の直前（ユーザー指定・2026-08-13）＝どちらも
+       「見た目は同じだが別のコードポイント」の系統なので隣に並べる。 -->
+  <item name="VerticalPunctuation" regex="[\x{FE10}-\x{FE19}\x{FE30}-\x{FE44}\x{FE47}\x{FE48}]" default="1" use="1"/>
+  <item name="CJKRadicalAndKangxiRadical" regex="[\x{2E80}-\x{2FDF}]" default="1" use="1"/>
+  <item name="CJKCompatibilityIdeograph" regex="[\x{F900}-\x{FA0D}\x{FA10}\x{FA12}\x{FA15}-\x{FA1E}\x{FA20}\x{FA22}\x{FA25}\x{FA26}\x{FA2A}-\x{FAFF}\x{2F800}-\x{2FFFF}]" default="1" use="1"/>
+  <item name="PUA" regex="\p{Co}" default="1" use="1"/>
+  <!-- 文字化け代替文字 U+FFFD（リビジョン5・2026-08-01）。**壊れたバイト列を寛容にデコードした痕跡**
+       ＝エンコーディングの取り違え・バイト単位の切り詰め・単独サロゲート等。元の字は復元できない。
+       浮紙自身は厳密デコード（String(data:encoding:) が nil）＋非 lossy 保存なので U+FFFD も「?」も
+       作らない＝本文にあれば必ず外部由来。「?」（エンコード側の代替）とは発生方向が逆なので混同しない。 -->
+  <item name="ReplacementCharacter" regex="\x{FFFD}" default="1" use="1"/>
+
+  <!-- ここから下は、ユーザーが実務で育てた項目を既定へ昇格したもの（リビジョン6・2026-08-01。
+       原典＝材料フォルダ内のチェック項目 *.checup9）。日本語まじりのパターンをそのまま使う。
+       ⚠️ XML の属性値なので " は &quot; と書く（' はそのままでよい）。 -->
+  <item name="HalfwidthKana" regex="[\x{FF61}-\x{FF9F}]" default="1" use="1"/>
+  <!-- 分離した濁点・半濁点＝「が」が「か＋濁点」の2文字になっている状態（リビジョン4・2026-08-01）。
+       3形すべてを1つの名前で拾う: 結合 3099/309A（Mn）・全角の単独 309B/309C（Sk）・半角 FF9E/FF9F（Lm）。
+       カテゴリがばらばらなので \p{M} 等では half しか拾えない（3099/309A だけが結合文字列に該当）。
+       結合形は「結合文字列」項目とも重なるが、原因が名前で分かる利点を採る（ユーザー確定）。 -->
+  <item name="SeparatedVoicedSoundMarks" regex="[\x{3099}\x{309A}\x{309B}\x{309C}\x{FF9E}\x{FF9F}]" default="1" use="1"/>
+  <item name="StraightQuotes" regex="['&quot;]" default="1" use="1"/>
+  <!-- 受け（”）で始まり受けで終わる＝間に起こしが無い＝起こしが欠けている箇所。 -->
+  <item name="UnpairedSmartDoubleQuotes" regex="”[^“\r\n]+?”" default="1" use="1"/>
+  <item name="RepeatedJapanesePunctuation" regex="[。、・]{2,}" default="1" use="1"/>
+  <item name="RepeatedProlongedSoundMark" regex="ー{2,}" default="1" use="1"/>
+  <!-- カタカナ・音引きの直後にある「音引きに似た字」＝誤入力の疑い。
+       似ているだけで正しい場合もある（ダッシュ・全角ハイフン・漢数字の一・康煕部首の⼀・ハングルのㅡ）。 -->
+  <item name="SuspectedProlongedSoundMark" regex="(?&lt;=[ァ-ヺー])[―—─━－−一⼀ㅡ]" default="1" use="1"/>
+  <item name="NoBreakSpace" regex="\x{00A0}" default="1" use="1"/>
+
+  <!-- 和欧間の欧文スペース（リビジョン7・2026-08-12）。「全角扱いの字」と「欧文の字」に挟まれた
+       U+0020 の並びを、どちらの向きでも拾う。両側とも正の lookaround（(?<=全角) +(?=欧文) の形）
+       なので、行頭・行末のスペースや全角同士・欧文同士の間には反応しない。
+       文字クラスは FormattingTables.swift の waoukanFullWidth／waoukanProportional と共通定義で、
+       整形「和欧間　欧文スペース削除」も同じ定義（＋タブ）を使う。**片方を直したら必ず両方直すこと。**
+       全角側は defaultFullWidthChars（AJ1収録字の精密列挙）そのものではなく、そのブロック単位の近似：
+       欧文文脈と衝突する低番地（Latin-1記号・一般句読点・文字様記号）だけ精密列挙の採用判断を踏襲し
+       （en/emダッシュ・™・„ 等を巻き込まないため）、高番地の記号・CJK一帯はブロック丸ごと。 -->
+  <item name="LatinSpaceBetweenFullAndProp" regex="(?&lt;=[§¨°±´¶×÷\x{2010}\x{2015}\x{2016}\x{2018}\x{2019}\x{201C}\x{201D}†‡‥…‰\x{2032}\x{2033}※‼⁂⁇⁈⁉⁑\x{205A}\x{205D}℀℃℅℉ℊℏℓ№℡\x{212B}ℵ℻\x{0370}-\x{04FF}\x{2150}-\x{23FF}\x{2460}-\x{27BF}\x{2900}-\x{2BFF}\x{2E80}-\x{2FDF}\x{3000}-\x{30FF}\x{3190}-\x{33FF}\x{3400}-\x{9FFF}\x{F900}-\x{FAFF}\x{FE10}-\x{FE19}\x{FE30}-\x{FE4F}\x{FF01}-\x{FF60}\x{FFE0}-\x{FFE5}\x{1F100}-\x{1F2FF}\x{20000}-\x{2FFFF}]) +(?=[\x{0021}-\x{007E}\x{00C0}-\x{00D6}\x{00D8}-\x{00F6}\x{00F8}-\x{024F}])|(?&lt;=[\x{0021}-\x{007E}\x{00C0}-\x{00D6}\x{00D8}-\x{00F6}\x{00F8}-\x{024F}]) +(?=[§¨°±´¶×÷\x{2010}\x{2015}\x{2016}\x{2018}\x{2019}\x{201C}\x{201D}†‡‥…‰\x{2032}\x{2033}※‼⁂⁇⁈⁉⁑\x{205A}\x{205D}℀℃℅℉ℊℏℓ№℡\x{212B}ℵ℻\x{0370}-\x{04FF}\x{2150}-\x{23FF}\x{2460}-\x{27BF}\x{2900}-\x{2BFF}\x{2E80}-\x{2FDF}\x{3000}-\x{30FF}\x{3190}-\x{33FF}\x{3400}-\x{9FFF}\x{F900}-\x{FAFF}\x{FE10}-\x{FE19}\x{FE30}-\x{FE4F}\x{FF01}-\x{FF60}\x{FFE0}-\x{FFE5}\x{1F100}-\x{1F2FF}\x{20000}-\x{2FFFF}])" default="1" use="1"/>
+  <!-- 和字間の欧文スペース（ステップ257・2026-08-13）。「全角扱いの字」同士に挟まれた U+0020 の並び。
+       文字クラスは上の「和欧間の欧文スペース」の**全角側と同一のものを両側に**置いた形
+       （＝あちらを直したらこちらも直す。生成はあちらの全角側クラスの機械的コピー）。
+       両側とも全角のときだけこちらが拾い、片側でも欧文が絡めば上の項目が拾う＝2項目は重ならない。 -->
+  <item name="LatinSpaceBetweenFulls" regex="(?&lt;=[§¨°±´¶×÷\x{2010}\x{2015}\x{2016}\x{2018}\x{2019}\x{201C}\x{201D}†‡‥…‰\x{2032}\x{2033}※‼⁂⁇⁈⁉⁑\x{205A}\x{205D}℀℃℅℉ℊℏℓ№℡\x{212B}ℵ℻\x{0370}-\x{04FF}\x{2150}-\x{23FF}\x{2460}-\x{27BF}\x{2900}-\x{2BFF}\x{2E80}-\x{2FDF}\x{3000}-\x{30FF}\x{3190}-\x{33FF}\x{3400}-\x{9FFF}\x{F900}-\x{FAFF}\x{FE10}-\x{FE19}\x{FE30}-\x{FE4F}\x{FF01}-\x{FF60}\x{FFE0}-\x{FFE5}\x{1F100}-\x{1F2FF}\x{20000}-\x{2FFFF}]) +(?=[§¨°±´¶×÷\x{2010}\x{2015}\x{2016}\x{2018}\x{2019}\x{201C}\x{201D}†‡‥…‰\x{2032}\x{2033}※‼⁂⁇⁈⁉⁑\x{205A}\x{205D}℀℃℅℉ℊℏℓ№℡\x{212B}ℵ℻\x{0370}-\x{04FF}\x{2150}-\x{23FF}\x{2460}-\x{27BF}\x{2900}-\x{2BFF}\x{2E80}-\x{2FDF}\x{3000}-\x{30FF}\x{3190}-\x{33FF}\x{3400}-\x{9FFF}\x{F900}-\x{FAFF}\x{FE10}-\x{FE19}\x{FE30}-\x{FE4F}\x{FF01}-\x{FF60}\x{FFE0}-\x{FFE5}\x{1F100}-\x{1F2FF}\x{20000}-\x{2FFFF}])" default="1" use="1"/>
+  <!-- ！？直後に全角スペースなし（2026-10-24 ユーザー指示で追加・位置も指定＝和字間の欧文スペースの直後）。
+       ストックの既定項目「！？直後に全角スペースなし」（DefaultStock.json）と同じ正規表現。
+       直後が約物や行末の場合はマッチしない。ストック側はそのまま残す（両方に同じ項目がある）。 -->
+  <item name="NoFullWidthSpaceAfterExclamationQuestion" regex="[！？](?![　！？（）［］｛｝「」『』〈〉《》〔〕【】〘〙〖〗｢｣“”‘’()\[\]{}、。，．・：；…‥―─—〜～]|$)" default="1" use="1"/>
+
+  <!-- 文字体系（2026-11-22 ユーザー確定）。旧フォルダ「アルファベットそっくり」（LatinLookalike*）は
+       ラテン文字にそっくりな字だけを手で選んでいた＝選別が恣意的なので、**その文字体系の字を全部拾う**形に改めた。
+       - ローマ数字＝Number Forms の U+2160-2188 全部（Ⅰ〜Ⅻ・ⅰ〜ⅻ・ↀ 等の古形まで）。
+         ローマ数字は Unicode では用字が Latin なので \p{…} では指定できない＝コード範囲で書く。
+       - ギリシャ文字＝\p{sc=Greek}（拡張ギリシャ文字・Ω OHM SIGN 等を含む。コプト文字 03E2-03EF は含まない）
+         ＋ 037E（；に見えるギリシャ疑問符）・0387（·に見えるアノ・テレイア）。この2字は用字が Common で
+         \p{sc=Greek} に入らないが、旧項目が拾っていたので明示的に残す。
+       - キリル文字＝\p{sc=Cyrillic}（拡張ブロックを含む）。
+       ⚠️ **\p{Greek}／\p{Cyrillic}（sc= なし）にしないこと。** PCRE2 10.40 以降の \p{用字名} は
+       Script_Extensions で判定する＝複数の用字で共用される字まで拾う。同梱 10.47 の実測で
+       \p{Greek} は U+00B7（MIDDLE DOT）・結合アクセント U+0300/0301/0304/0306/0308/0313/0342/0345・205D を、
+       \p{Cyrillic} は U+02BC（ʼ）・U+0300-0302/0304/0306/0308/030B/0311・2E43 を拾った
+       ＝分解形の é などラテン文字の本文に誤検出する。\p{sc=…} は Script（用字そのもの）だけで判定する。
+       ⚠️ **内部名は旧項目（LatinLookalike*）と別にした**＝既存リストのコピーは内部名から表示名を引くので、
+       同じ内部名で中身だけ変えると「名前は新・中身は旧」になる。旧内部名の表示名は localizedName に残してある。 -->
+  <folder name="WritingSystems">
+    <item name="RomanNumerals" regex="[\x{2160}-\x{2188}]" default="1" use="1"/>
+    <item name="GreekLetters" regex="[\p{sc=Greek}\x{037E}\x{0387}]" default="1" use="1"/>
+    <item name="CyrillicLetters" regex="\p{sc=Cyrillic}" default="1" use="1"/>
+  </folder>
+</checkup>

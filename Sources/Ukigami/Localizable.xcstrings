@@ -1,0 +1,6765 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "\\0 in %lld replacement patterns will be changed to $0 for PCRE2 compatibility." : {
+      "comment" : "Migration window: note that \\0 in replacement text is rewritten to $0 when importing",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PCRE2で意味が変わる%lld件の置換欄の\\0を$0に自動修正して取り込みます。"
+          }
+        }
+      }
+    },
+    "%@ (%@)" : {
+      "comment" : "Formatting item row: the item name followed by the checklist it checks with",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（%@）"
+          }
+        }
+      }
+    },
+    "%@ (checklist deleted)" : {
+      "comment" : "Formatting item row: the specified checklist is gone and its name is unknown",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（チェックリスト削除済み）"
+          }
+        }
+      }
+    },
+    "%@ (custom)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（カスタム）"
+          }
+        }
+      }
+    },
+    "%@ (deleted: %@)" : {
+      "comment" : "Formatting item row: the specified checklist (2nd) no longer exists. Keep “deleted” before the name so it survives tail truncation.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（削除済み：%@）"
+          }
+        }
+      }
+    },
+    "%@ (deleted)" : {
+      "comment" : "Settings > Open: checklist popup entry whose checklist no longer exists",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（削除済み）"
+          }
+        }
+      }
+    },
+    "%@ characters" : {
+      "comment" : "Status bar: character count with digit grouping (e.g. 12,345)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@文字"
+          }
+        }
+      }
+    },
+    "%@ copy" : {
+      "comment" : "Name of a duplicated formatting set",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のコピー"
+          }
+        }
+      }
+    },
+    "%@ Help" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ヘルプ"
+          }
+        }
+      }
+    },
+    "%lld Chars" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld文字"
+          }
+        }
+      }
+    },
+    "%lld items imported." : {
+      "comment" : "Migration window: result alert message",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個の項目を取り込みました。"
+          }
+        }
+      }
+    },
+    "%lld of %lld incompatible" : {
+      "comment" : "Encoding compatibility panel: position among the incompatible spots (1st is the current one, 2nd is the total)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非互換%2$lld件のうち%1$lld件目"
+          }
+        }
+      }
+    },
+    "%lld pt" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pt"
+          }
+        }
+      }
+    },
+    "Add extended attribute" : {
+      "comment" : "Save panel checkbox: write the encoding extended attribute (this save only)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡張属性を付ける"
+          }
+        }
+      }
+    },
+    "Copied text ends with whitespace." : {
+      "comment" : "Clipboard whitespace warning: heading",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーしたテキストの末尾に空白文字があります。"
+          }
+        }
+      }
+    },
+    "Copied text starts and ends with whitespace." : {
+      "comment" : "Clipboard whitespace warning: heading",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーしたテキストの先頭と末尾に空白文字があります。"
+          }
+        }
+      }
+    },
+    "Copied text starts with whitespace." : {
+      "comment" : "Clipboard whitespace warning: heading",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーしたテキストの先頭に空白文字があります。"
+          }
+        }
+      }
+    },
+    "End: %@" : {
+      "comment" : "Clipboard whitespace warning: code points of whitespace at the end of the text",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "末尾：%@"
+          }
+        }
+      }
+    },
+    "Start: %@" : {
+      "comment" : "Clipboard whitespace warning: code points of whitespace at the start of the text",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先頭：%@"
+          }
+        }
+      }
+    },
+    "• Cancel closes the window without opening the file." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "・キャンセルすると、ファイルを開かずにウインドウを閉じます。"
+          }
+        }
+      }
+    },
+    "• Even without gaiji, some symbols (〜 ‖ − ¢ £ ¬) open as different Unicode characters depending on the choice." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "・外字がなくても、〜 ‖ − ¢ £ ¬ などの記号は選択によって別のUnicode文字として開かれます。"
+          }
+        }
+      }
+    },
+    "• Files from Windows are normally CP932." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "・Windows由来のファイルなら、通常はCP932です。"
+          }
+        }
+      }
+    },
+    "• If the text looks garbled after opening, you can reopen it from the encoding display in the status bar." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "・開いた結果が文字化けしていた場合は、ステータスバーのエンコーディング表示から開き直せます。"
+          }
+        }
+      }
+    },
+    "• If there are Shift JIS gaiji, the wrong choice will garble them." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "・シフトJIS外字がある場合、選択を誤ると外字が文字化けします。"
+          }
+        }
+      }
+    },
+    "• The wrong choice will garble characters such as circled numbers." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "・選択を誤ると丸数字などが文字化けします。"
+          }
+        }
+      }
+    },
+    "△ Ascending" : {
+      "comment" : "Tools menu > Sort Selected Lines: ascending order",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "△ 昇順"
+          }
+        }
+      }
+    },
+    "▽ Descending" : {
+      "comment" : "Tools menu > Sort Selected Lines: descending order",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "▽ 降順"
+          }
+        }
+      }
+    },
+    "1 em" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1em"
+          }
+        }
+      }
+    },
+    "1/2 em" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/2em"
+          }
+        }
+      }
+    },
+    "A formatting set with the same name already exists in Ukigami 9." : {
+      "comment" : "Migration window: tooltip on a grayed-out formatting set (name collision)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同じ名前の整形セットが浮紙９にすでにあります。"
+          }
+        }
+      }
+    },
+    "About %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@について"
+          }
+        }
+      }
+    },
+    "About Checklists" : {
+      "comment" : "Checkup editor window: accessibility label of the ? button at the bottom of the checklist pane",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリストについて"
+          }
+        }
+      }
+    },
+    "Acknowledgements" : {
+      "comment" : "Acknowledgements window title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "謝辞"
+          }
+        }
+      }
+    },
+    "Acknowledgements…" : {
+      "comment" : "Help menu: opens the acknowledgements window (bundled font credits)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "謝辞…"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "comment" : "AddRemoveButton: accessibility label for the + segment",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加"
+          }
+        }
+      }
+    },
+    "Add encoding extended attribute" : {
+      "comment" : "Settings > Saving files: write com.apple.TextEncoding xattr on save",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディングの拡張属性を追加"
+          }
+        }
+      }
+    },
+    "Add Folder" : {
+      "comment" : "Format panel sidebar: create a new set folder",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダを追加"
+          }
+        }
+      }
+    },
+    "Add from Library" : {
+      "comment" : "Bundled-library sheet: window title",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリから追加"
+          }
+        }
+      }
+    },
+    "Add from Library…" : {
+      "comment" : "Checkup editor “…” popover: open the bundled-library sheet",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリから追加…"
+          }
+        }
+      }
+    },
+    "Add Selected Items" : {
+      "comment" : "Bundled-library sheet: confirm button",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目を追加"
+          }
+        }
+      }
+    },
+    "Add theme" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマを追加"
+          }
+        }
+      }
+    },
+    "Add to “%@”…" : {
+      "comment" : "Find panel stock menu: add current search/replace to the named formatting set (%@ = set name, shown while the formatting panel is open)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@”に追加…"
+          }
+        }
+      }
+    },
+    "Add to Formatting Set…" : {
+      "comment" : "Find panel stock menu: add current search/replace to the formatting panel's set (disabled generic form when the panel is closed)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セットに追加…"
+          }
+        }
+      }
+    },
+    "Adobe IVS → CJK Compatibility Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adobe IVS → 互換漢字"
+          }
+        }
+      }
+    },
+    "Alphabet" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベット"
+          }
+        }
+      }
+    },
+    "Alphabet: Replace All with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベット　すべて全角"
+          }
+        }
+      }
+    },
+    "Alphabet: Replace All with Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベット　すべて半角"
+          }
+        }
+      }
+    },
+    "Alphabet: Replace Up to %lld Chars with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベット　%lld文字まで全角"
+          }
+        }
+      }
+    },
+    "Alternation (Or)" : {
+      "comment" : "Regex insert menu: |",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択（または）"
+          }
+        }
+      }
+    },
+    "Always open documents in tabs" : {
+      "comment" : "Settings > File > Windows: when on, new and opened documents join the frontmost document window as tabs",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文書を常にタブで開く"
+          }
+        }
+      }
+    },
+    "Any Character" : {
+      "comment" : "Regex insert menu: .",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意の1文字"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観"
+          }
+        }
+      }
+    },
+    "Appearance…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観…"
+          }
+        }
+      }
+    },
+    "ASCII" : {
+
+    },
+    "Auto" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
+          }
+        }
+      }
+    },
+    "Auto-detected" : {
+      "comment" : "Status bar encoding popover: how the file's encoding was determined (shown next to the value)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動判定"
+          }
+        }
+      }
+    },
+    "Automatic current line highlight" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在行ハイライトを自動"
+          }
+        }
+      }
+    },
+    "Automatic invisible characters color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可視文字の色を自動"
+          }
+        }
+      }
+    },
+    "Automatic tab guide color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ線の色を自動"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "comment" : "Help window toolbar: go back (accessibility label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "戻る"
+          }
+        }
+      }
+    },
+    "Background" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背景"
+          }
+        }
+      }
+    },
+    "Backslash" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バックスラッシュ"
+          }
+        }
+      }
+    },
+    "Beginning of Line" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行頭"
+          }
+        }
+      }
+    },
+    "Between Full And Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "和欧間"
+          }
+        }
+      }
+    },
+    "Between Full and Proportional: Delete Spaces" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "和欧間　欧文スペース削除"
+          }
+        }
+      }
+    },
+    "BOL: Delete Whitespaces" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行頭　空白文字削除"
+          }
+        }
+      }
+    },
+    "BOL: Replace Whitespaces with Full One" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行頭　空白文字を全角1文字に統一"
+          }
+        }
+      }
+    },
+    "Box Drawings Light Horizontal" : {
+      "comment" : "Tools > Input submenu: U+2500",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "横細線素片"
+          }
+        }
+      }
+    },
+    "Bracket" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "括弧"
+          }
+        }
+      }
+    },
+    "Bracket: Delete Whitespaces around the Full Bracket" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "括弧　全角括弧の前後空白文字削除"
+          }
+        }
+      }
+    },
+    "Bracket: Replace All with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "括弧　すべて全角"
+          }
+        }
+      }
+    },
+    "Bracket: Replace All with Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "括弧　すべて半角"
+          }
+        }
+      }
+    },
+    "Break" : {
+      "comment" : "Edit menu: insert an undo break point (stop coalescing so the next edit is a separate undo unit)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "区切る"
+          }
+        }
+      }
+    },
+    "Breaks" : {
+      "comment" : "Format panel + menu: break characters submenu title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行系文字"
+          }
+        }
+      }
+    },
+    "Breaks: Replace All with LF" : {
+      "comment" : "Default row name for the allBreaksToLineBreak builtin step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行系文字　すべてLFに"
+          }
+        }
+      }
+    },
+    "Breaks: Replace Page Breaks with Empty Lines" : {
+      "comment" : "Default row name for the pageBreakToEmptyLine builtin step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行系文字　改ページを空行に"
+          }
+        }
+      }
+    },
+    "Breaks: Replace Soft Line Breaks with LF" : {
+      "comment" : "Default row name for the softLineBreakToLineBreak builtin step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行系文字　段落内改行をLFに"
+          }
+        }
+      }
+    },
+    "Bring All to Front" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてを手前に移動"
+          }
+        }
+      }
+    },
+    "Built-in theme. Duplicate to edit." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "組み込みテーマです。編集するには複製してください。"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        }
+      }
+    },
+    "Cannot reopen with this encoding" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このエンコーディングで開き直せません"
+          }
+        }
+      }
+    },
+    "Capture Group" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャプチャグループ"
+          }
+        }
+      }
+    },
+    "Carriage Return (CR)" : {
+      "comment" : "Invisible glyph row: U+000D",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行CR"
+          }
+        }
+      }
+    },
+    "Change Name" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名称を変更"
+          }
+        }
+      }
+    },
+    "Change Name…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名称を変更…"
+          }
+        }
+      }
+    },
+    "Character Class Constants…" : {
+      "comment" : "Format panel gear menu (hidden, option-click): dump whitespace etc. character-class constants into a new window",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字クラス定数…"
+          }
+        }
+      }
+    },
+    "Character Classes" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字クラス"
+          }
+        }
+      }
+    },
+    "Character Set" : {
+      "comment" : "Regex insert menu: [ ]",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字集合"
+          }
+        }
+      }
+    },
+    "Characters" : {
+      "comment" : "Count popover: row label for the character count",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字数"
+          }
+        }
+      }
+    },
+    "Characters not in %@" : {
+      "comment" : "Name of a generated check item. %@ is a font name.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@にない文字"
+          }
+        }
+      }
+    },
+    "Check" : {
+      "comment" : "Checkup panel: main button that runs the checks (was Update)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック"
+          }
+        }
+      }
+    },
+    "Check Compatibility" : {
+      "comment" : "Encoding compatibility panel: the button that runs the check",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "互換性チェック"
+          }
+        }
+      }
+    },
+    "Check Compatibility highlights those characters in the text. If possible, select a different text encoding." : {
+      "comment" : "Save failure alert: recovery suggestion, shown under the description",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「互換性チェック」でその文字をハイライトできます。可能な場合は、別のテキストエンコーディングを選んでください。"
+          }
+        }
+      }
+    },
+    "Check for specific characters" : {
+      "comment" : "Settings > Open: run the checkup when a file is opened",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "特定の文字をチェックする"
+          }
+        }
+      }
+    },
+    "Check item" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック項目"
+          }
+        }
+      }
+    },
+    "Check Item…" : {
+      "comment" : "Checkup panel library: first row that opens the item sheet to create a new item",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック項目…"
+          }
+        }
+      }
+    },
+    "Check Items" : {
+      "comment" : "Migration window: category name / Checkup editor window: header above the item list",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック項目"
+          }
+        }
+      }
+    },
+    "Checklist" : {
+      "comment" : "Settings > Open: popup label choosing the checklist used when a file is opened",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリスト"
+          }
+        }
+      }
+    },
+    "Checklist name" : {
+      "comment" : "Placeholder of the name field in the checkup panel's name sheets",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリスト名"
+          }
+        }
+      }
+    },
+    "Checklists" : {
+      "comment" : "Checkup panel sidebar: fixed header title above the checklist list",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリスト"
+          }
+        }
+      }
+    },
+    "Checks the whole document when a file is opened, and shows the checkup panel if any specific character is found." : {
+      "comment" : "Settings > Open: caption under “Check for specific characters”",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを開いたときに文書全体をチェックし、特定の文字が見つかったらチェックパネルを表示します。"
+          }
+        }
+      }
+    },
+    "Checkup Panel" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックパネル"
+          }
+        }
+      }
+    },
+    "Checkup Specific Characters" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "特定の文字をチェック"
+          }
+        }
+      }
+    },
+    "Checkup Warning Characters" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "特定の文字をチェック"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "comment" : "Open/save panel default button and list chooser confirm button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択"
+          }
+        }
+      }
+    },
+    "Choose a font" : {
+      "comment" : "Title of the sheet that picks one face out of a font file with several",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォントを選択"
+          }
+        }
+      }
+    },
+    "Choose a font. The check item will find characters that the font does not have." : {
+      "comment" : "Message of the font open panel (Tools ▸ Create Check Item for Characters Not in a Font…)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォントを選んでください。そのフォントにない文字を検出するチェック項目を作ります。"
+          }
+        }
+      }
+    },
+    "Choose the Shift JIS variant" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シフトJISの種類を選択してください"
+          }
+        }
+      }
+    },
+    "CJK Compatibility Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CJK互換漢字"
+          }
+        }
+      }
+    },
+    "CJK Compatibility Ideograph → Adobe IVS" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "互換漢字 → Adobe IVS"
+          }
+        }
+      }
+    },
+    "CJK Compatibility Ideograph → SVS Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "互換漢字 → SVS漢字"
+          }
+        }
+      }
+    },
+    "CJK Radical / Kangxi Radical" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CJK部首補助／康煕部首"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリア"
+          }
+        }
+      }
+    },
+    "Clear History" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴を消去"
+          }
+        }
+      }
+    },
+    "Clear Menu" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューを消去"
+          }
+        }
+      }
+    },
+    "Click a shortcut field, then press the new keys." : {
+      "comment" : "Shortcuts settings: footer instruction",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ショートカット欄をクリックし、新しいキーを押して割り当てます。"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
+          }
+        }
+      }
+    },
+    "Code Point" : {
+      "comment" : "Regex insert menu: \\x{ }",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードポイント"
+          }
+        }
+      }
+    },
+    "Code points" : {
+      "comment" : "Count popover: column header for the Unicode code point (scalar) count",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードポイント"
+          }
+        }
+      }
+    },
+    "Codepoint" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードポイント"
+          }
+        }
+      }
+    },
+    "Codepoint Panel" : {
+      "comment" : "Tools menu: toggle the codepoint panel (⌘U)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードポイントパネル"
+          }
+        }
+      }
+    },
+    "Codepoints" : {
+      "comment" : "Codepoint panel: window title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードポイント"
+          }
+        }
+      }
+    },
+    "Codepoints in Selection" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択内のコードポイント"
+          }
+        }
+      }
+    },
+    "Color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色"
+          }
+        }
+      }
+    },
+    "Color regular expressions" : {
+      "comment" : "Settings > Tools: syntax coloring toggle for regex fields",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正規表現をカラーリングする"
+          }
+        }
+      }
+    },
+    "Colors" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色"
+          }
+        }
+      }
+    },
+    "Combining Characters" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結合文字"
+          }
+        }
+      }
+    },
+    "Compose a Combining Character Sequence" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結合文字列を合成する"
+          }
+        }
+      }
+    },
+    "Compose combining character sequences when possible while checking" : {
+      "comment" : "Tools settings > Checkup Panel: apply safe NFC to the document before detection (safe = compatibility ideographs and the like are left alone)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック時に結合文字列をできるだけ合成する"
+          }
+        }
+      }
+    },
+    "Compose combining characters when possible" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結合文字をできるだけ合成する"
+          }
+        }
+      }
+    },
+    "Conflicts with “%@”" : {
+      "comment" : "Shortcuts settings: shown under a row whose key duplicates another command (%@ = the other command name)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」と重複しています"
+          }
+        }
+      }
+    },
+    "Control Character excluding a line break and tab" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行とタブ以外の制御文字"
+          }
+        }
+      }
+    },
+    "Convert All Line Breaks to LF" : {
+      "comment" : "Tools menu: convert all line separators (CRLF/CR/VT/NEL/LS/PS) in the editor to LF; page break (FF) becomes an empty line. Same processing as the 'Breaks: Replace All with LF' format step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての改行系文字をLFにする"
+          }
+        }
+      }
+    },
+    "Convert all line endings" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行コードの全置換"
+          }
+        }
+      }
+    },
+    "Convert all line endings to LF" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行コードをLFに全置換する"
+          }
+        }
+      }
+    },
+    "Convert Selection to Kana" : {
+      "comment" : "Tools menu: convert words containing kanji in the selection to their hiragana readings (for sorting)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択範囲を仮名に変換"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
+          }
+        }
+      }
+    },
+    "Copy All" : {
+      "comment" : "Codepoint panel: copy all displayed codepoints",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてコピー"
+          }
+        }
+      }
+    },
+    "Copy Format" : {
+      "comment" : "Codepoint panel: tooltip of the format segmented control (0061 / U+0061 / \\x{0061})",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー書式"
+          }
+        }
+      }
+    },
+    "Copy on Select" : {
+      "comment" : "Tools menu / status bar: copy selection to clipboard automatically (per-window toggle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択でコピー"
+          }
+        }
+      }
+    },
+    "Copy on Select is off. Click to turn on. Hold Option while selecting to copy once." : {
+      "comment" : "Status bar: help for the Copy on Select indicator (OFF)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「選択でコピー」オフ。クリックでオン。Optionを押しながら選択すると、その選択だけコピーします。"
+          }
+        }
+      }
+    },
+    "Copy on Select is on: selected text is copied to the clipboard. Click to turn off. Hold Option while selecting to skip copying once." : {
+      "comment" : "Status bar: help for the Copy on Select indicator (ON)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「選択でコピー」オン：選択したテキストがクリップボードにコピーされます。クリックでオフ。Optionを押しながら選択すると、その選択だけコピーしません。"
+          }
+        }
+      }
+    },
+    "Could not determine the encoding" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディングを判定できませんでした"
+          }
+        }
+      }
+    },
+    "Could not read the font" : {
+      "comment" : "Alert title when a chosen font file cannot be read",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォントを読めませんでした"
+          }
+        }
+      }
+    },
+    "CP932 (Windows)" : {
+
+    },
+    "CR" : {
+
+    },
+    "Create Check Item for Characters Not in a Font…" : {
+      "comment" : "Tools menu: hidden item shown while the Option key is held",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォントにない文字のチェック項目を作成…"
+          }
+        }
+      }
+    },
+    "CRLF" : {
+
+    },
+    "Current line highlight" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在行ハイライト"
+          }
+        }
+      }
+    },
+    "Cursor" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カーソル"
+          }
+        }
+      }
+    },
+    "Custom Check Items" : {
+      "comment" : "Checkup panel library: category that stores the user's own check items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムチェック項目"
+          }
+        }
+      }
+    },
+    "Custom item" : {
+      "comment" : "Accessibility label for the purple diamond mark shown on user-created check items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム項目"
+          }
+        }
+      }
+    },
+    "Cut" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カット"
+          }
+        }
+      }
+    },
+    "Cyrillic Letters" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キリル文字"
+          }
+        }
+      }
+    },
+    "Cyrillic Letters Resembling Latin" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベットそっくり キリル文字"
+          }
+        }
+      }
+    },
+    "Default" : {
+      "comment" : "Checkup panel: name of the set created on first migration",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルト"
+          }
+        }
+      }
+    },
+    "Default check items inside will be kept." : {
+      "comment" : "Checkup editor: appended to the folder-deletion confirmation when the folder contains default items (they are moved out, not deleted)",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中の既定チェック項目は残ります。"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        }
+      }
+    },
+    "Delete %lld check items from this checklist?" : {
+      "comment" : "Checkup panel, right pane: confirm removing several selected rows (the selection includes custom items). Draft edit, so it can still be reverted — do not say it cannot be undone.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個のチェック項目をこのチェックリストから削除しますか？"
+          }
+        }
+      }
+    },
+    "Delete %lld check items? This cannot be undone." : {
+      "comment" : "Checkup panel sidebar: confirm deleting multiple custom check items from the library store (immediate and permanent)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個のチェック項目を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete %lld checklists? This cannot be undone." : {
+      "comment" : "Checkup panel sidebar: confirm deleting multiple selected checklists",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個のチェックリストを削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete %lld formatting items? This cannot be undone." : {
+      "comment" : "Stock panel: confirm deleting multiple selected formatting items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個の整形項目を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete %lld formatting sets? This cannot be undone." : {
+      "comment" : "Format panel sidebar: confirm deleting multiple selected sets",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個の整形セットを削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete Check Item" : {
+      "comment" : "Checkup panel: alert title when deleting check items with the minus button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック項目を削除"
+          }
+        }
+      }
+    },
+    "Delete Checklist" : {
+      "comment" : "Checkup panel: alert title when deleting the current checklist",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリストを削除"
+          }
+        }
+      }
+    },
+    "Delete Folder" : {
+      "comment" : "Format panel sidebar: alert title when deleting multiple folders",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダを削除"
+          }
+        }
+      }
+    },
+    "Delete Folder “%@”" : {
+      "comment" : "Format panel sidebar: alert title when deleting one folder (with its sets)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ「%@」を削除"
+          }
+        }
+      }
+    },
+    "Delete Formatting Item" : {
+      "comment" : "Stock panel: alert title when deleting formatting items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形項目を削除"
+          }
+        }
+      }
+    },
+    "Delete Formatting Set" : {
+      "comment" : "Format panel sidebar: alert title when deleting selected sets",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セットを削除"
+          }
+        }
+      }
+    },
+    "Delete Line Breaks in Selection" : {
+      "comment" : "Tools menu: remove all line separators (LF/CR/CRLF/VT/FF/NEL/LS/PS) within the selection in the editor; the page break (FF) is removed too",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択範囲内の改行系文字を削除"
+          }
+        }
+      }
+    },
+    "Delete Only the Detected Character" : {
+      "comment" : "Checkup panel: button to remove a detected character that cannot be selected on its own (inside emoji / combining character sequences)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検出文字だけを削除"
+          }
+        }
+      }
+    },
+    "Delete Spaces" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "欧文スペース削除"
+          }
+        }
+      }
+    },
+    "Delete the check item “%@” from this checklist?" : {
+      "comment" : "Checkup panel, right pane: confirm removing one custom (◆) row with the minus button. Draft edit, so it can still be reverted — do not say it cannot be undone.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック項目「%@」をこのチェックリストから削除しますか？"
+          }
+        }
+      }
+    },
+    "Delete the check item “%@”? This cannot be undone." : {
+      "comment" : "Checkup panel sidebar: confirm deleting one custom check item from the library store (immediate and permanent)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェック項目「%@」を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the checklist “%@”? This cannot be undone." : {
+      "comment" : "Checkup panel: confirm deleting the current checklist",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリスト「%@」を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the folder “%@” and its %lld check items? This cannot be undone." : {
+      "comment" : "Checkup editor: confirm deleting a folder together with the user items inside",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ「%@」とその中のチェック項目%lld個を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the folder “%@” and its %lld formatting items? This cannot be undone." : {
+      "comment" : "Stock panel: confirm deleting one folder that contains items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ「%@」とその中の整形項目%lld個を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the folder “%@”? This cannot be undone." : {
+      "comment" : "Stock panel: confirm deleting one empty folder",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ「%@」を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the formatting item “%@”? This cannot be undone." : {
+      "comment" : "Stock panel: confirm deleting one formatting item",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形項目「%@」を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the formatting set “%@”? This cannot be undone." : {
+      "comment" : "Format panel sidebar: confirm deleting one selected set",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セット「%@」を削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the selected folders? This cannot be undone." : {
+      "comment" : "Stock panel: confirm deleting multiple selected folders (no items)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したフォルダを削除しますか？この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the selected items (including %lld checklists)? This cannot be undone." : {
+      "comment" : "Checkup panel sidebar: confirm deleting a selection that contains folders",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目を削除しますか？（チェックリスト%lld個を含む）この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the selected items (including %lld formatting sets)? This cannot be undone." : {
+      "comment" : "Format panel sidebar: confirm deleting a selection that contains groups",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目を削除しますか？（整形セット%lld個を含む）この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the selected items, including %lld check items? This cannot be undone." : {
+      "comment" : "Checkup editor: confirm deleting a mixed selection of folders and items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目を削除しますか？（チェック項目%lld個を含む）この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete the selected items, including %lld formatting items? This cannot be undone." : {
+      "comment" : "Stock panel: confirm deleting a selection that contains folders and items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目を削除しますか？（整形項目%lld個を含む）この操作は取り消せません。"
+          }
+        }
+      }
+    },
+    "Delete theme" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマを削除"
+          }
+        }
+      }
+    },
+    "Delete Whitespaces" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空白文字削除"
+          }
+        }
+      }
+    },
+    "Delete Whitespaces around the Full Bracket" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全角括弧の前後空白文字削除"
+          }
+        }
+      }
+    },
+    "Detect automatically when the panel opens" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パネルを開いたときに自動検出する"
+          }
+        }
+      }
+    },
+    "detected" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検出"
+          }
+        }
+      }
+    },
+    "Detecting…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検出中…"
+          }
+        }
+      }
+    },
+    "Determined by BOM" : {
+      "comment" : "Status bar encoding popover: encoding was determined by the BOM",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BOMで確定"
+          }
+        }
+      }
+    },
+    "Digit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字"
+          }
+        }
+      }
+    },
+    "Digit: Fix Circled Digits" : {
+      "comment" : "Default row name for the digitFixCircled builtin step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字　丸数字を直す"
+          }
+        }
+      }
+    },
+    "Digit: Replace All with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字　すべて全角"
+          }
+        }
+      }
+    },
+    "Digit: Replace All with Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字　すべて半角"
+          }
+        }
+      }
+    },
+    "Digit: Replace Only 1 Digit with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字　1桁のみ全角"
+          }
+        }
+      }
+    },
+    "Digit: Replace Only 2 Digits with Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字　2桁のみ半角"
+          }
+        }
+      }
+    },
+    "Document" : {
+      "comment" : "Count popover: section header for counts over the whole document",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文書全体"
+          }
+        }
+      }
+    },
+    "Document Window Title" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドキュメントウインドウ名"
+          }
+        }
+      }
+    },
+    "Dollar Sign" : {
+      "comment" : "Regex insert menu: $$ (literal dollar in replacement)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドル記号"
+          }
+        }
+      }
+    },
+    "Don't expand" : {
+      "comment" : "Settings > Tools > Checkup Panel: value shown when auto-expanding detected items is off (0)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "展開しない"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "comment" : "Manage window groups sheet: close button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        }
+      }
+    },
+    "Duplicate Selected Row" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択行を複製"
+          }
+        }
+      }
+    },
+    "Duplicate theme" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマを複製"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編集"
+          }
+        }
+      }
+    },
+    "Em Dash" : {
+      "comment" : "Tools > Input submenu: U+2014",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EMダッシュ"
+          }
+        }
+      }
+    },
+    "Em Space" : {
+      "comment" : "Invisible glyph row: U+2003",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EMスペース"
+          }
+        }
+      }
+    },
+    "Emoji Modifier" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "絵文字モディファイア"
+          }
+        }
+      }
+    },
+    "Emoji Variation Selector" : {
+      "comment" : "Checkup panel: default check item name (U+FE0E / U+FE0F)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "絵文字異体字セレクタ"
+          }
+        }
+      }
+    },
+    "En Dash" : {
+      "comment" : "Tools > Input submenu: U+2013",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ENダッシュ"
+          }
+        }
+      }
+    },
+    "En Space" : {
+      "comment" : "Tools > Input submenu: U+2002",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ENスペース"
+          }
+        }
+      }
+    },
+    "Encoding" : {
+      "comment" : "Settings > Save: group heading for the encoding-related rows",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディング"
+          }
+        }
+      }
+    },
+    "Encoding Compatibility" : {
+      "comment" : "Encoding compatibility panel: window title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディング互換性"
+          }
+        }
+      }
+    },
+    "Encoding Compatibility Panel" : {
+      "comment" : "Tools menu: show/hide the encoding compatibility panel",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディング互換性パネル"
+          }
+        }
+      }
+    },
+    "Encoding in current file" : {
+      "comment" : "Status bar encoding popover: secondary heading for the file on disk when saving converts it",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のファイルのエンコーディング"
+          }
+        }
+      }
+    },
+    "Encoding to be saved" : {
+      "comment" : "Status bar encoding popover: heading for the encoding used on next save",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存予定のファイルのエンコーディング"
+          }
+        }
+      }
+    },
+    "Encoding:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディング:"
+          }
+        }
+      }
+    },
+    "End of Line" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行末"
+          }
+        }
+      }
+    },
+    "End of Text" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索対象の末尾"
+          }
+        }
+      }
+    },
+    "Enter a line number and press Return to go to that line" : {
+      "comment" : "Count popover: tooltip of the go-to-line field",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行番号を入力してReturnキーを押すと、その行へ移動します"
+          }
+        }
+      }
+    },
+    "Enter codepoints (XXXX, U+XXXX, or \\x{XXXX})" : {
+      "comment" : "Codepoint panel: tooltip of the codepoint-to-character input field",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードポイントを入力（XXXX・U+XXXX・\\x{XXXX}）"
+          }
+        }
+      }
+    },
+    "Enter Full Screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルスクリーンにする"
+          }
+        }
+      }
+    },
+    "EOL: Delete Whitespaces" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行末　空白文字削除"
+          }
+        }
+      }
+    },
+    "EUC-JP" : {
+
+    },
+    "Exactly n Times" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちょうどn回"
+          }
+        }
+      }
+    },
+    "Excluding line breaks" : {
+      "comment" : "Count popover: row label for the character count with line breaks removed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行を除く"
+          }
+        }
+      }
+    },
+    "Expand detected items" : {
+      "comment" : "Settings > Tools > Checkup Panel: stepper label for the maximum match count of items expanded after a check",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検出した項目を展開する"
+          }
+        }
+      }
+    },
+    "Export failed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出せませんでした"
+          }
+        }
+      }
+    },
+    "Export…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出し…"
+          }
+        }
+      }
+    },
+    "Extended attribute" : {
+      "comment" : "Status bar encoding popover: encoding came from the com.apple.TextEncoding extended attribute",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡張属性"
+          }
+        }
+      }
+    },
+    "Figure Space" : {
+      "comment" : "Tools > Input submenu: U+2007",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字の間隔"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル"
+          }
+        }
+      }
+    },
+    "File name: %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル名：%@"
+          }
+        }
+      }
+    },
+    "Filter" : {
+      "comment" : "Formatting library: search field placeholder that narrows the catalog",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "絞り込み"
+          }
+        }
+      }
+    },
+    "Find" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索"
+          }
+        }
+      }
+    },
+    "Find & Replace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索置換"
+          }
+        }
+      }
+    },
+    "Find & Replace Field Font" : {
+      "comment" : "Find panel: title of the font popover opened from the … button (sets the font of the search and replace fields)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索／置換欄のフォント"
+          }
+        }
+      }
+    },
+    "Find & Replace…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索置換…"
+          }
+        }
+      }
+    },
+    "Find Next" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次を検索"
+          }
+        }
+      }
+    },
+    "Find Previous" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前を検索"
+          }
+        }
+      }
+    },
+    "Find, Formatting & Checkup Panels" : {
+      "comment" : "Settings > Tools: section for regex-field options shared by the three panels",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索／整形／チェックパネル"
+          }
+        }
+      }
+    },
+    "Find:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索:"
+          }
+        }
+      }
+    },
+    "Find…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索…"
+          }
+        }
+      }
+    },
+    "Fix Circled Digits" : {
+      "comment" : "Format panel + menu: item in the Digit submenu (sans-serif dingbat circled digits → standard circled digits)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "丸数字を直す"
+          }
+        }
+      }
+    },
+    "Fix Dakuten and Handakuten" : {
+      "comment" : "Format panel + menu: item in the Kana submenu (compose standalone U+309B/309C marks)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "濁点半濁点を直す"
+          }
+        }
+      }
+    },
+    "Floating" : {
+      "comment" : "Tools menu item / titlebar pin button label: keep the frontmost edit window above other apps (per-window toggle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フローティング"
+          }
+        }
+      }
+    },
+    "Floating off. Click to keep this window above other apps." : {
+      "comment" : "Titlebar pin button tooltip when floating is off",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フローティングはオフ。クリックするとこのウインドウを常に最前面（他のアプリより上）にします。"
+          }
+        }
+      }
+    },
+    "Floating on: this window stays above other apps. Click to turn off." : {
+      "comment" : "Titlebar pin button tooltip when floating is on",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フローティングはオン。このウインドウは常に最前面（他のアプリより上）に表示されます。クリックでオフにします。"
+          }
+        }
+      }
+    },
+    "Folder %lld" : {
+      "comment" : "Format panel: name given to folders converted from old separator lines",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ%lld"
+          }
+        }
+      }
+    },
+    "Folder name" : {
+      "comment" : "Format/Check panel sidebar: placeholder in the Change Name sheet when renaming a folder",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ名"
+          }
+        }
+      }
+    },
+    "Font" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォント"
+          }
+        }
+      }
+    },
+    "Font size" : {
+      "comment" : "Print panel summary: item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字サイズ"
+          }
+        }
+      }
+    },
+    "Font size:" : {
+      "comment" : "Print panel accessory: label before the font size field",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字サイズ:"
+          }
+        }
+      }
+    },
+    "Form Feed (FF)" : {
+      "comment" : "Invisible glyph row: U+000C",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改ページ(FF)"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォーマット"
+          }
+        }
+      }
+    },
+    "Formatting" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキスト整形"
+          }
+        }
+      }
+    },
+    "Formatting failed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形を実行できませんでした"
+          }
+        }
+      }
+    },
+    "Formatting Items" : {
+      "comment" : "Stock panel: tab title for the formatting-item (find/replace) warehouse",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形項目"
+          }
+        }
+      }
+    },
+    "Formatting Panel" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形パネル"
+          }
+        }
+      }
+    },
+    "Formatting Sets" : {
+      "comment" : "Format panel sidebar: fixed header title above the set list (also the default file name when exporting multiple sets)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セット"
+          }
+        }
+      }
+    },
+    "Forward" : {
+      "comment" : "Help window toolbar: go forward (accessibility label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "進む"
+          }
+        }
+      }
+    },
+    "Four-Per-Em Space" : {
+      "comment" : "Tools > Input submenu: U+2005",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/4スペース"
+          }
+        }
+      }
+    },
+    "Full-Width Space" : {
+      "comment" : "Invisible glyph row: U+3000 ideographic space",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全角スペース"
+          }
+        }
+      }
+    },
+    "Generate" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "生成"
+          }
+        }
+      }
+    },
+    "Go" : {
+      "comment" : "Count popover: button that moves the caret to the entered line",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動"
+          }
+        }
+      }
+    },
+    "Go to Line…" : {
+      "comment" : "Edit > Find menu: open the line number field in the count popover (⌘J)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行へ移動…"
+          }
+        }
+      }
+    },
+    "Graphemes" : {
+      "comment" : "Count popover: column header for the extended grapheme cluster count (what a reader sees as one character)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書記素"
+          }
+        }
+      }
+    },
+    "Greek Letters" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ギリシャ文字"
+          }
+        }
+      }
+    },
+    "Greek Letters Resembling Latin" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベットそっくり ギリシャ文字"
+          }
+        }
+      }
+    },
+    "Group %lld" : {
+      "comment" : "Window groups: default name for a new group (numbered)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ%lld"
+          }
+        }
+      }
+    },
+    "Group 1" : {
+      "comment" : "Regex insert menu: $1",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ1"
+          }
+        }
+      }
+    },
+    "Group 2" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ2"
+          }
+        }
+      }
+    },
+    "Group 3" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ3"
+          }
+        }
+      }
+    },
+    "Group name" : {
+      "comment" : "Register window group sheet: name field placeholder",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ名"
+          }
+        }
+      }
+    },
+    "Group References" : {
+      "comment" : "Regex insert menu: category (replace side)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ参照"
+          }
+        }
+      }
+    },
+    "Groups" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ"
+          }
+        }
+      }
+    },
+    "Hair Space" : {
+      "comment" : "Tools > Input submenu: U+200A",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "極細スペース"
+          }
+        }
+      }
+    },
+    "Halfwidth Kana" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "半角カナ"
+          }
+        }
+      }
+    },
+    "Help" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルプ"
+          }
+        }
+      }
+    },
+    "Hide %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を非表示"
+          }
+        }
+      }
+    },
+    "Hide Others" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかを非表示"
+          }
+        }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴"
+          }
+        }
+      }
+    },
+    "Horizontal Bar" : {
+      "comment" : "Tools > Input submenu: U+2015",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホリゾンタルバー"
+          }
+        }
+      }
+    },
+    "How do you want to save this file?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このファイルを\nどのエンコーディングで保存しますか？"
+          }
+        }
+      }
+    },
+    "Hyphens in %lld regular expressions will be escaped for PCRE2 compatibility." : {
+      "comment" : "Migration window: note about automatic regex repair",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PCRE2で使えない%lld件の正規表現のハイフンを自動修正して取り込みます。"
+          }
+        }
+      }
+    },
+    "Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漢字"
+          }
+        }
+      }
+    },
+    "Ideograph: Adobe IVS → CJK Compatibility Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漢字　Adobe IVS → 互換漢字"
+          }
+        }
+      }
+    },
+    "Ideograph: CJK Compatibility Ideograph → Adobe IVS" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漢字　互換漢字 → Adobe IVS"
+          }
+        }
+      }
+    },
+    "Ideograph: CJK Compatibility Ideograph → SVS Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漢字　互換漢字 → SVS漢字"
+          }
+        }
+      }
+    },
+    "Ideograph: Resolve CJK Radical and Kangxi Radical" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漢字　CJK部首補助／康煕部首を解決"
+          }
+        }
+      }
+    },
+    "Ideograph: SVS Ideograph → CJK Compatibility Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "漢字　SVS漢字 → 互換漢字"
+          }
+        }
+      }
+    },
+    "Ignore Case" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文字/小文字を無視"
+          }
+        }
+      }
+    },
+    "Import failed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み込めませんでした"
+          }
+        }
+      }
+    },
+    "Import Selected Items" : {
+      "comment" : "Migration window: default button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目を取り込む"
+          }
+        }
+      }
+    },
+    "Import Ukigami 8 Settings" : {
+      "comment" : "Migration window title and result alert title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定の取り込み"
+          }
+        }
+      }
+    },
+    "Import Ukigami 8 Settings…" : {
+      "comment" : "App menu item and format panel gear menu: opens the migration window",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定を取り込む…"
+          }
+        }
+      }
+    },
+    "Import…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み込み…"
+          }
+        }
+      }
+    },
+    "In Selection Only" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択範囲のみ"
+          }
+        }
+      }
+    },
+    "Input" : {
+      "comment" : "Tools menu: Input submenu title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力"
+          }
+        }
+      }
+    },
+    "Insert" : {
+      "comment" : "Codepoint panel: insert the converted characters at the caret of the document window",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "挿入"
+          }
+        }
+      }
+    },
+    "Insert Pattern" : {
+      "comment" : "Find panel: @ button (regex token insertion menu)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "記法を挿入"
+          }
+        }
+      }
+    },
+    "Invalid codepoint" : {
+      "comment" : "Codepoint panel: shown in red when the codepoint input cannot be parsed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無効なコードポイント"
+          }
+        }
+      }
+    },
+    "Invisible Characters" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可視文字"
+          }
+        }
+      }
+    },
+    "JIS (ISO-2022-JP)" : {
+
+    },
+    "Kana" : {
+      "comment" : "Format panel + menu: kana submenu title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仮名"
+          }
+        }
+      }
+    },
+    "Kana: Fix Dakuten and Handakuten" : {
+      "comment" : "Default row name for the kanaFixDakutenHandakuten builtin step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仮名　濁点半濁点を直す"
+          }
+        }
+      }
+    },
+    "Kana: Replace Halfwidth Kana with Full" : {
+      "comment" : "Default row name for the katakanaAllFull builtin step",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仮名　半角カナを全角"
+          }
+        }
+      }
+    },
+    "Keep as-is" : {
+      "comment" : "Line ending option: do not convert",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置換しない"
+          }
+        }
+      }
+    },
+    "Kind:" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "種別:"
+          }
+        }
+      }
+    },
+    "Larger" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大きく"
+          }
+        }
+      }
+    },
+    "Last Tab" : {
+      "comment" : "Window menu ▸ Tabs: select the last tab (Shift-Command-9)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最後のタブ"
+          }
+        }
+      }
+    },
+    "Latin Space" : {
+      "comment" : "Invisible glyph row: U+0020 (key \"Space\" is taken by TabWidthUnit)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "欧文スペース"
+          }
+        }
+      }
+    },
+    "Latin Space between Full and Proportional" : {
+      "comment" : "Checkup default item: U+0020 run between a fullwidth-zone character and a proportional (Latin) character",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "和欧間の欧文スペース"
+          }
+        }
+      }
+    },
+    "Latin Space between Full-Width Characters" : {
+      "comment" : "Checkup default item: U+0020 run between two fullwidth-zone characters",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "和字間の欧文スペース"
+          }
+        }
+      }
+    },
+    "Layout" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイアウト"
+          }
+        }
+      }
+    },
+    "LF" : {
+
+    },
+    "Library" : {
+      "comment" : "Formatting and checkup panels: tooltip of the hamburger button that opens the built-in items catalog drawer",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリ"
+          }
+        }
+      }
+    },
+    "Line Break (CR, LF, CRLF)" : {
+      "comment" : "Regex insert menu: \\R",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行（CR・LF・CRLF）"
+          }
+        }
+      }
+    },
+    "Line Endings" : {
+      "comment" : "Settings > Save: group heading for the line-ending rows",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行コード"
+          }
+        }
+      }
+    },
+    "Line endings in current document" : {
+      "comment" : "Line ending popover: section header for the line endings in the text currently being edited (the in-memory buffer)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のドキュメントの改行"
+          }
+        }
+      }
+    },
+    "Line endings in current file" : {
+      "comment" : "Line ending popover: header for the current on-disk file’s line endings, shown under On save when the ending will be converted",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のファイルの改行"
+          }
+        }
+      }
+    },
+    "Line endings to be saved" : {
+      "comment" : "Line ending popover: section header for the line endings that will be written on the next save",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存予定のファイルの改行"
+          }
+        }
+      }
+    },
+    "Line Endings:" : {
+      "comment" : "Save panel accessory: label for the line-ending popup (next to Encoding:)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行コード:"
+          }
+        }
+      }
+    },
+    "Line Feed (LF)" : {
+      "comment" : "Invisible glyph row: U+000A",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行LF"
+          }
+        }
+      }
+    },
+    "Line Highlight" : {
+      "comment" : "View menu: toggle the current-line background band",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行ハイライト"
+          }
+        }
+      }
+    },
+    "Line Number" : {
+      "comment" : "Count popover: placeholder of the go-to-line field",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行番号"
+          }
+        }
+      }
+    },
+    "Line Numbers" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行番号"
+          }
+        }
+      }
+    },
+    "Line Separator (LS)" : {
+      "comment" : "Invisible glyph row: U+2028",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行区切り(LS)"
+          }
+        }
+      }
+    },
+    "Line spacing" : {
+      "comment" : "Print panel summary: item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行間"
+          }
+        }
+      }
+    },
+    "Line spacing:" : {
+      "comment" : "Print panel accessory: label before the line spacing field",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行間:"
+          }
+        }
+      }
+    },
+    "Line spacing: %lld pt" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行間: %lld pt"
+          }
+        }
+      }
+    },
+    "Lines" : {
+      "comment" : "Count popover: logical line count (lines separated by LF/CR/CRLF)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行数"
+          }
+        }
+      }
+    },
+    "Lookahead" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "肯定先読み"
+          }
+        }
+      }
+    },
+    "Lookaround" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "後読み・先読み"
+          }
+        }
+      }
+    },
+    "Lookbehind" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "肯定後読み"
+          }
+        }
+      }
+    },
+    "Lowercase Letter" : {
+      "comment" : "Regex insert menu: \\p{Ll}",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "小文字"
+          }
+        }
+      }
+    },
+    "MacJapanese" : {
+
+    },
+    "Makes invisible characters gray when regular expressions aren't colored." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ここはカラーリングしないときの不可視文字の色をグレーにする設定です。"
+          }
+        }
+      }
+    },
+    "Manage Groups…" : {
+      "comment" : "Window > Window Groups menu: open the manage sheet",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループの管理…"
+          }
+        }
+      }
+    },
+    "Manage Window Groups" : {
+      "comment" : "Manage window groups sheet: title label",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウグループの管理"
+          }
+        }
+      }
+    },
+    "Marks" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "補助記号"
+          }
+        }
+      }
+    },
+    "Match %lld of %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$lld件中 %1$lld件目"
+          }
+        }
+      }
+    },
+    "Menu" : {
+      "comment" : "Shortcuts settings: popup label to choose which menu's commands to list",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニュー"
+          }
+        }
+      }
+    },
+    "Merge Duplicate Rows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重複行をまとめる"
+          }
+        }
+      }
+    },
+    "Merge Duplicate Selected Lines" : {
+      "comment" : "Tools menu: merge consecutive identical lines among the lines touched by the selection",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択行の重複をまとめる"
+          }
+        }
+      }
+    },
+    "Minimize" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しまう"
+          }
+        }
+      }
+    },
+    "Mixed" : {
+      "comment" : "Line endings are mixed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "混在"
+          }
+        }
+      }
+    },
+    "More Actions" : {
+      "comment" : "Format panel sidebar: accessibility label for the … button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他の操作"
+          }
+        }
+      }
+    },
+    "My Themes" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マイテーマ"
+          }
+        }
+      }
+    },
+    "n or More Times" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "n回以上"
+          }
+        }
+      }
+    },
+    "n to m Times" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "n回からm回"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前"
+          }
+        }
+      }
+    },
+    "Name (required)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前（必須）"
+          }
+        }
+      }
+    },
+    "Name:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前:"
+          }
+        }
+      }
+    },
+    "Named Group" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前付きグループ"
+          }
+        }
+      }
+    },
+    "Named Group Reference" : {
+      "comment" : "Regex insert menu: ${name}",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前付きグループ参照"
+          }
+        }
+      }
+    },
+    "Negated Character Set" : {
+      "comment" : "Regex insert menu: [^ ]",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "否定文字集合"
+          }
+        }
+      }
+    },
+    "Negative Lookahead" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "否定先読み"
+          }
+        }
+      }
+    },
+    "Negative Lookbehind" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "否定後読み"
+          }
+        }
+      }
+    },
+    "New" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規"
+          }
+        }
+      }
+    },
+    "New Checklist" : {
+      "comment" : "Checkup panel: title of the name sheet when creating a new checklist",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規チェックリスト"
+          }
+        }
+      }
+    },
+    "New Checklist…" : {
+      "comment" : "Checkup panel: title of the name sheet when creating a new (empty) checklist",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規チェックリスト…"
+          }
+        }
+      }
+    },
+    "New Folder" : {
+      "comment" : "Format panel sidebar: default name of a newly created folder",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規フォルダ"
+          }
+        }
+      }
+    },
+    "New Formatting Set" : {
+      "comment" : "Format panel: title of the name sheet when creating a new formatting set",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規整形セット"
+          }
+        }
+      }
+    },
+    "New Formatting Set…" : {
+      "comment" : "Format panel top-right menu: create a new formatting set",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規整形セット…"
+          }
+        }
+      }
+    },
+    "New Tab" : {
+      "comment" : "File menu: add a new document as a tab in the current window",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規タブ"
+          }
+        }
+      }
+    },
+    "New Theme" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規テーマ"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次へ"
+          }
+        }
+      }
+    },
+    "No characters could be read from this font." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このフォントから収録文字を読み取れませんでした。"
+          }
+        }
+      }
+    },
+    "No characters in\nthe target range." : {
+      "comment" : "Formatting and checkup panels: red badge to the right of the Run / Check button when the target range is empty (Selection on with a caret only, or an empty document). Two lines on purpose to keep the badge narrow",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理範囲に\n文字がありません"
+          }
+        }
+      }
+    },
+    "No check items found in the file." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルにチェック項目が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "no checklist" : {
+      "comment" : "Formatting panel: run result when the checklist specified by the item is missing",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リストなし"
+          }
+        }
+      }
+    },
+    "No checklists found in the file." : {
+      "comment" : "Checkup panel sidebar: import failed because the JSON has no checklists",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルにチェックリストが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "No document window" : {
+      "comment" : "Encoding compatibility panel: shown when there is no frontmost document window to check",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文書ウインドウがありません"
+          }
+        }
+      }
+    },
+    "No formatting sets found in the file." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルに整形セットが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "No Full-Width Space after ！ or ？" : {
+      "comment" : "Checkup default item: fullwidth ！ or ？ not followed by U+3000 (punctuation and line end excluded)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "！？直後に全角スペースなし"
+          }
+        }
+      }
+    },
+    "No History" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴はありません"
+          }
+        }
+      }
+    },
+    "No incompatible characters" : {
+      "comment" : "Encoding compatibility panel: the check found nothing",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非互換の文字はありません"
+          }
+        }
+      }
+    },
+    "No line breaks" : {
+      "comment" : "Line ending popover: shown when the text has no line breaks",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行なし"
+          }
+        }
+      }
+    },
+    "No more matches" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これ以上見つかりません"
+          }
+        }
+      }
+    },
+    "No Selection" : {
+      "comment" : "Codepoint panel: placeholder when the document has no selection",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択がありません"
+          }
+        }
+      }
+    },
+    "No Ukigami 8 settings were found." : {
+      "comment" : "Migration window: empty state message",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "No-Break Space" : {
+      "comment" : "Invisible glyph row / Tools > Input submenu: U+00A0",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分散禁止スペース"
+          }
+        }
+      }
+    },
+    "Non-Breaking Hyphen" : {
+      "comment" : "Tools > Input submenu: U+2011",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分散禁止ハイフン"
+          }
+        }
+      }
+    },
+    "Non-capturing Group" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非キャプチャグループ"
+          }
+        }
+      }
+    },
+    "Noncontiguous Layout" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非連続レイアウト"
+          }
+        }
+      }
+    },
+    "none" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なし"
+          }
+        }
+      }
+    },
+    "None" : {
+      "comment" : "Shortcuts settings: shown in the shortcut field when no key is assigned",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なし"
+          }
+        }
+      }
+    },
+    "Not a Digit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数字以外"
+          }
+        }
+      }
+    },
+    "Not a Word Boundary" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "単語の境界以外"
+          }
+        }
+      }
+    },
+    "Not a Word Character" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "単語構成文字以外"
+          }
+        }
+      }
+    },
+    "Not checked yet" : {
+      "comment" : "Encoding compatibility panel: initial state, before the check button is pressed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未チェック"
+          }
+        }
+      }
+    },
+    "Not found" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "見つかりません"
+          }
+        }
+      }
+    },
+    "not implemented" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未実装"
+          }
+        }
+      }
+    },
+    "Not implemented yet" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未実装"
+          }
+        }
+      }
+    },
+    "Not Whitespace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空白文字以外"
+          }
+        }
+      }
+    },
+    "Note" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メモ"
+          }
+        }
+      }
+    },
+    "Note:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メモ:"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "comment" : "Print panel summary: setting is disabled",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        }
+      }
+    },
+    "Offset" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "On" : {
+      "comment" : "Print panel summary: setting is enabled",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オン"
+          }
+        }
+      }
+    },
+    "One or More Times" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1回以上"
+          }
+        }
+      }
+    },
+    "One or More Times (Lazy)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1回以上（最短一致）"
+          }
+        }
+      }
+    },
+    "Open" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開く"
+          }
+        }
+      }
+    },
+    "Open Recent" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近使った項目を開く"
+          }
+        }
+      }
+    },
+    "Open…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開く…"
+          }
+        }
+      }
+    },
+    "Option:" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オプション:"
+          }
+        }
+      }
+    },
+    "Page Setup…" : {
+      "comment" : "File menu: opens the page layout panel",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ページ設定…"
+          }
+        }
+      }
+    },
+    "Paragraph Separator (PS)" : {
+      "comment" : "Invisible glyph row: U+2029",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "段落区切り(PS)"
+          }
+        }
+      }
+    },
+    "Paste" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ペースト"
+          }
+        }
+      }
+    },
+    "Pattern error" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パターンエラー"
+          }
+        }
+      }
+    },
+    "Pattern error at %lld: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パターンエラー（位置 %1$lld）: %2$@"
+          }
+        }
+      }
+    },
+    "Pattern error: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パターンエラー: %@"
+          }
+        }
+      }
+    },
+    "perl did not finish within %lld seconds, so it was stopped. The text was not changed." : {
+      "comment" : "Formatting error: a Perl step exceeded the time limit (%lld = seconds) and was killed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "perlが%lld秒以内に終わらなかったため、中止しました。本文は変更していません。"
+          }
+        }
+      }
+    },
+    "perl exited with an error." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "perlがエラー終了しました。"
+          }
+        }
+      }
+    },
+    "Perl: %@" : {
+      "comment" : "Find panel ≡ stock menu: prefix for grayed-out Perl items (not loadable into search/replace)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perl：%@"
+          }
+        }
+      }
+    },
+    "Position" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置"
+          }
+        }
+      }
+    },
+    "Possible Mistyped Prolonged Sound Mark" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音引きの誤入力の疑いがある文字"
+          }
+        }
+      }
+    },
+    "Presets" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プリセット"
+          }
+        }
+      }
+    },
+    "Press keys…" : {
+      "comment" : "Shortcuts settings: shown in the shortcut field while waiting for the new keys",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーを入力…"
+          }
+        }
+      }
+    },
+    "Previous" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前へ"
+          }
+        }
+      }
+    },
+    "Print footer (page number)" : {
+      "comment" : "Print panel accessory: checkbox to print the page footer",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フッタをプリント（ページ番号）"
+          }
+        }
+      }
+    },
+    "Print header (file name, date)" : {
+      "comment" : "Print panel accessory: checkbox to print the page header",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘッダをプリント（ファイル名・日付）"
+          }
+        }
+      }
+    },
+    "Print invisible characters" : {
+      "comment" : "Print panel accessory: checkbox to print invisible-character glyphs",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可視文字をプリント"
+          }
+        }
+      }
+    },
+    "Print…" : {
+      "comment" : "File menu: opens the print panel",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プリント…"
+          }
+        }
+      }
+    },
+    "Private Use Area (PUA)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "私用領域（PUA）"
+          }
+        }
+      }
+    },
+    "pt" : {
+      "comment" : "Print panel: unit after the font size / line spacing fields",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pt"
+          }
+        }
+      }
+    },
+    "Punctuation" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "約物"
+          }
+        }
+      }
+    },
+    "Punctuation Space" : {
+      "comment" : "Tools > Input submenu: U+2008",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "句読点の間隔"
+          }
+        }
+      }
+    },
+    "Punctuation: Resolve Vertical Punctuation" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "約物　縦組用約物を解決"
+          }
+        }
+      }
+    },
+    "Quit %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を終了"
+          }
+        }
+      }
+    },
+    "Reason: “Convert all line endings” is %@" : {
+      "comment" : "Status bar line ending popover: why saving uses this line ending (%@ = LF/CRLF/CR/Keep as-is)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理由：「改行コードの全置換」%@"
+          }
+        }
+      }
+    },
+    "Reason: “Save non-Unicode as UTF-8” is on" : {
+      "comment" : "Status bar encoding popover: why saving converts to UTF-8 (setting)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理由：「非UnicodeをUTF-8で保存する」オン"
+          }
+        }
+      }
+    },
+    "Reason: “Use CR for MacJapanese” is on" : {
+      "comment" : "Status bar line ending popover: why saving uses CR",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理由：「MacJapaneseはCRに置換する」オン"
+          }
+        }
+      }
+    },
+    "Reason: “Use CRLF for CP932” is on" : {
+      "comment" : "Status bar line ending popover: why saving uses CRLF",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理由：「CP932はCRLFに置換する」オン"
+          }
+        }
+      }
+    },
+    "Reason: Ukigami does not support %@" : {
+      "comment" : "Status bar encoding popover: why saving converts to UTF-8 (encoding not offered for saving, e.g. EUC-JP)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理由：浮紙は%@に非対応"
+          }
+        }
+      }
+    },
+    "Reason: Ukigami saves UTF-16 only with a BOM" : {
+      "comment" : "Status bar encoding popover: why a BOM-less UTF-16 file (opened as LE/BE) is saved as UTF-16 (with BOM)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理由：UTF-16はBOM付きでのみ保存します"
+          }
+        }
+      }
+    },
+    "Redo" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "やり直す"
+          }
+        }
+      }
+    },
+    "RegEx:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正規表現:"
+          }
+        }
+      }
+    },
+    "RegEx: PCRE2" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正規表現　PCRE2"
+          }
+        }
+      }
+    },
+    "RegEx: Perl" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正規表現　Perl"
+          }
+        }
+      }
+    },
+    "Regional Indicator Symbols" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "国旗絵文字の地域指定記号"
+          }
+        }
+      }
+    },
+    "Register" : {
+      "comment" : "Register window group sheet: confirm button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登録"
+          }
+        }
+      }
+    },
+    "Register Window Group" : {
+      "comment" : "Register window group sheet: title label",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウグループを登録"
+          }
+        }
+      }
+    },
+    "Register…" : {
+      "comment" : "Window > Window Groups menu: save the current layout as a group",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登録…"
+          }
+        }
+      }
+    },
+    "Regular Expression" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正規表現"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "comment" : "AddRemoveButton: accessibility label for the − segment",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        }
+      }
+    },
+    "Removes detected characters that cannot be selected on their own because they are inside emoji or combining character sequences." : {
+      "comment" : "Checkup panel: tooltip for the “Delete Only the Detected Character” button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "絵文字や結合文字列の内部にあって単独で選択できない検出文字を、選択範囲から取り除きます"
+          }
+        }
+      }
+    },
+    "Reopen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開き直す"
+          }
+        }
+      }
+    },
+    "Reopen with %@?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@で開き直しますか？"
+          }
+        }
+      }
+    },
+    "Reopen with encoding" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このエンコーディングで開き直す"
+          }
+        }
+      }
+    },
+    "Repeated Ideographic Full Stop / Comma / Katakana Middle Dot" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "句点/読点/中黒の連続"
+          }
+        }
+      }
+    },
+    "Repeated Prolonged Sound Mark" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音引き連続"
+          }
+        }
+      }
+    },
+    "Repetition" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繰り返し"
+          }
+        }
+      }
+    },
+    "Replace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置換"
+          }
+        }
+      }
+    },
+    "Replace & Find Next" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置換 → 次へ検索"
+          }
+        }
+      }
+    },
+    "Replace All" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて置換"
+          }
+        }
+      }
+    },
+    "Replace All to Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて全角"
+          }
+        }
+      }
+    },
+    "Replace All to Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて半角"
+          }
+        }
+      }
+    },
+    "Replace All with LF" : {
+      "comment" : "Format panel + menu: item in the Breaks submenu (all newline chars → LF, page break → empty line)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてLFに"
+          }
+        }
+      }
+    },
+    "Replace Halfwidth Kana with Full" : {
+      "comment" : "Format panel + menu: item in the Kana submenu",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "半角カナを全角"
+          }
+        }
+      }
+    },
+    "Replace Only 1 Digit with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1桁のみ全角"
+          }
+        }
+      }
+    },
+    "Replace Only 2 Digits with Proportional" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2桁のみ半角"
+          }
+        }
+      }
+    },
+    "Replace Page Breaks with Empty Lines" : {
+      "comment" : "Format panel + menu: item in the Breaks submenu (FF U+000C → empty line)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改ページを空行に"
+          }
+        }
+      }
+    },
+    "Replace Soft Line Breaks with LF" : {
+      "comment" : "Format panel + menu: item in the Breaks submenu (LS U+2028 / VT U+000B → LF)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "段落内改行をLFに"
+          }
+        }
+      }
+    },
+    "Replace Up to N Chars with Full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "N文字まで全角"
+          }
+        }
+      }
+    },
+    "Replace Whitespaces with Full One" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空白文字を全角1文字に統一"
+          }
+        }
+      }
+    },
+    "Replace:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置換:"
+          }
+        }
+      }
+    },
+    "replaced" : {
+      "comment" : "Format panel run report: the step changed the text",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置換あり"
+          }
+        }
+      }
+    },
+    "Replaced %lld occurrence(s)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 件置換しました"
+          }
+        }
+      }
+    },
+    "Replacement Character (U+FFFD)" : {
+      "comment" : "Checkup panel: default check item name (U+FFFD, produced by lenient decoding of broken bytes)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字化け代替文字"
+          }
+        }
+      }
+    },
+    "Replaces the existing group with the same name." : {
+      "comment" : "Register window group sheet: shown when the entered name matches an existing group",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同名の既存グループを置き換えます。"
+          }
+        }
+      }
+    },
+    "Reset to theme size" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマのサイズに戻す"
+          }
+        }
+      }
+    },
+    "Resolve CJK Radical and Kangxi Radical" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CJK部首補助／康煕部首を解決"
+          }
+        }
+      }
+    },
+    "Resolve Vertical Punctuation" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "縦組用約物を解決"
+          }
+        }
+      }
+    },
+    "Restore All Defaults" : {
+      "comment" : "Shortcuts settings: reset every shortcut override",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルトに戻す"
+          }
+        }
+      }
+    },
+    "Restore Defaults" : {
+      "comment" : "Appearance settings: reset all invisible-glyph choices",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルトに戻す"
+          }
+        }
+      }
+    },
+    "Reverse Selected Lines" : {
+      "comment" : "Tools menu: reverse the order of the lines touched by the selection",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択行を逆順にする"
+          }
+        }
+      }
+    },
+    "Revert" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元に戻す"
+          }
+        }
+      }
+    },
+    "Revert to Saved" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存された状態に戻す"
+          }
+        }
+      }
+    },
+    "Roman Numerals" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ローマ数字"
+          }
+        }
+      }
+    },
+    "Roman Numerals Resembling Latin" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファベットそっくり ローマ数字"
+          }
+        }
+      }
+    },
+    "Run" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行"
+          }
+        }
+      }
+    },
+    "Run Check" : {
+      "comment" : "Tools menu: runs the checkup panel's detection (same as its Check button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックを実行"
+          }
+        }
+      }
+    },
+    "Run Formatting" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形を実行"
+          }
+        }
+      }
+    },
+    "Same as editor (%lld pt)" : {
+      "comment" : "Print panel summary: font size / line spacing follows the editor",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディタと同じ（%lld pt）"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        }
+      }
+    },
+    "Save As" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別名で保存"
+          }
+        }
+      }
+    },
+    "Save as %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@で保存"
+          }
+        }
+      }
+    },
+    "Save As…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別名で保存…"
+          }
+        }
+      }
+    },
+    "Save non-Unicode as UTF-8" : {
+      "comment" : "Settings > Save > Encoding: convert files opened in a non-Unicode encoding (CP932 / MacJapanese / ASCII) to UTF-8 when saving",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非UnicodeをUTF-8で保存する"
+          }
+        }
+      }
+    },
+    "Save overwrites the saved checklist. This cannot be undone." : {
+      "comment" : "Checkup panel: note in the Unsaved… popover",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「保存」は保存済みのチェックリストを上書きします。取り消せません。"
+          }
+        }
+      }
+    },
+    "Save overwrites the saved formatting set. This cannot be undone." : {
+      "comment" : "Format panel: note in the Unsaved… popover",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「保存」は保存済みの整形セットを上書きします。取り消せません。"
+          }
+        }
+      }
+    },
+    "Save to Stock" : {
+      "comment" : "Formatting/Checkup panel ... popover: copy the selected rows into the Stock panel",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストックへ保管"
+          }
+        }
+      }
+    },
+    "Save to Stock…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストックへ保管…"
+          }
+        }
+      }
+    },
+    "Saved data could not be read" : {
+      "comment" : "Alert title: a saved data file (formatting sets / Stock / checklists) could not be read and was reset",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存データを読み込めませんでした"
+          }
+        }
+      }
+    },
+    "Script:" : {
+      "comment" : "Formatting item editor: label of the find field when the engine is Perl (the field holds a perl -pe script)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクリプト:"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "comment" : "Find panel: placeholder shown in the empty search field",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索"
+          }
+        }
+      }
+    },
+    "Search fonts" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォントを検索"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてを選択"
+          }
+        }
+      }
+    },
+    "Select the check items to add." : {
+      "comment" : "Bundled-library sheet: header message",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加するチェック項目を選んでください。"
+          }
+        }
+      }
+    },
+    "Select the items to import from Ukigami 8." : {
+      "comment" : "Migration window: header message",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前バージョンの浮紙８から取り込む項目を選択してください。"
+          }
+        }
+      }
+    },
+    "Selected Checklist" : {
+      "comment" : "Formatting kind menu: use whichever checklist is selected at run time",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択中のチェックリスト"
+          }
+        }
+      }
+    },
+    "Selection" : {
+      "comment" : "Checkbox in the top row of the formatting and checkup panels: limit the run / check to the selected text (one shared setting, both panels stay in sync)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択範囲"
+          }
+        }
+      }
+    },
+    "Separated Voiced / Semi-Voiced Sound Mark" : {
+      "comment" : "Checkup panel: default check item name (U+3099/309A/309B/309C/FF9E/FF9F)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分離した濁点・半濁点"
+          }
+        }
+      }
+    },
+    "Services" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービス"
+          }
+        }
+      }
+    },
+    "Set name" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "セット名"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定…"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "comment" : "Settings window: tab label",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ショートカット"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
+          }
+        }
+      }
+    },
+    "Show All" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてを表示"
+          }
+        }
+      }
+    },
+    "Show character and line counts" : {
+      "comment" : "Status bar: tooltip for the character-count button that opens the counts popover",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字数・行数を表示"
+          }
+        }
+      }
+    },
+    "Show encoding details" : {
+      "comment" : "Status bar: tooltip of the encoding item (click shows a popover)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディングの詳細を表示"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "comment" : "Alert button: reveal the backup file in Finder",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finderに表示"
+          }
+        }
+      }
+    },
+    "Show Invisible Characters" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可視文字を表示"
+          }
+        }
+      }
+    },
+    "Show line ending details" : {
+      "comment" : "Help (hover) for the clickable line ending in the status bar",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "改行の内訳を表示"
+          }
+        }
+      }
+    },
+    "Show or hide invisible characters from the View menu. Their color follows the theme (Appearance tab)." : {
+      "comment" : "Invisibles settings tab: footer hint",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可視文字の表示/非表示は「表示」メニューで切り替えます。色はテーマ（外観タブ）に従います。"
+          }
+        }
+      }
+    },
+    "Show or Hide the Checklists" : {
+      "comment" : "Checkup panel: tooltip / accessibility label of the sidebar toggle button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリスト一覧を表示/非表示"
+          }
+        }
+      }
+    },
+    "Show or Hide the Formatting Set List" : {
+      "comment" : "Format panel: tooltip of the sidebar toggle button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セット一覧を表示/非表示"
+          }
+        }
+      }
+    },
+    "Show Tab Guides" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ線を表示"
+          }
+        }
+      }
+    },
+    "Showing only the first %lld codepoints" : {
+      "comment" : "Codepoint panel: note when the selection has more scalars than the display limit (%lld = the limit)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先頭%lld個のみ表示しています"
+          }
+        }
+      }
+    },
+    "Six-Per-Em Space" : {
+      "comment" : "Tools > Input submenu: U+2006",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/6スペース"
+          }
+        }
+      }
+    },
+    "Size: %lld pt" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズ: %lld pt"
+          }
+        }
+      }
+    },
+    "Smaller" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "小さく"
+          }
+        }
+      }
+    },
+    "Soft Hyphen" : {
+      "comment" : "Tools > Input submenu: U+00AD",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意ハイフン"
+          }
+        }
+      }
+    },
+    "Sort Selected Lines" : {
+      "comment" : "Tools menu: submenu title; sort the lines touched by the selection",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択行をソート"
+          }
+        }
+      }
+    },
+    "Space" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スペース"
+          }
+        }
+      }
+    },
+    "Spaces" : {
+      "comment" : "Invisibles settings tab: section of space characters",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スペース"
+          }
+        }
+      }
+    },
+    "Special Characters" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "特殊文字"
+          }
+        }
+      }
+    },
+    "Start of Line" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行頭"
+          }
+        }
+      }
+    },
+    "Start of Text" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索対象の先頭"
+          }
+        }
+      }
+    },
+    "Step “%@”: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステップ「%1$@」: %2$@"
+          }
+        }
+      }
+    },
+    "Stock" : {
+      "comment" : "Stock panel title / migration category: the stock holds both formatting items and check items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストック"
+          }
+        }
+      }
+    },
+    "Stock (Formatting Items)" : {
+      "comment" : "Find panel ≡ menu: submenu that lists the stocked formatting items (the check items tab is not listed here)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストック（整形項目）"
+          }
+        }
+      }
+    },
+    "Stock Panel" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストックパネル"
+          }
+        }
+      }
+    },
+    "Straight Quotation Marks" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレート引用符"
+          }
+        }
+      }
+    },
+    "Style" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スタイル"
+          }
+        }
+      }
+    },
+    "SVS Ideograph → CJK Compatibility Ideograph" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SVS漢字 → 互換漢字"
+          }
+        }
+      }
+    },
+    "System" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム"
+          }
+        }
+      }
+    },
+    "System Font" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システムフォント"
+          }
+        }
+      }
+    },
+    "Tab" : {
+      "comment" : "Invisible glyph row: U+0009",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ"
+          }
+        }
+      }
+    },
+    "Tab %lld" : {
+      "comment" : "Window menu ▸ Tabs: select the Nth tab (Shift-Command-1…8)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ%lld"
+          }
+        }
+      }
+    },
+    "Tab and Line Breaks" : {
+      "comment" : "Invisibles settings tab: section of tab and line break characters",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブと改行"
+          }
+        }
+      }
+    },
+    "Tab Guides" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ線"
+          }
+        }
+      }
+    },
+    "Tab width unit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ幅の単位"
+          }
+        }
+      }
+    },
+    "Tab width: %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ幅: %lld"
+          }
+        }
+      }
+    },
+    "Tabs" : {
+      "comment" : "Window menu: submenu for switching document tabs",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブ"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキスト"
+          }
+        }
+      }
+    },
+    "The bundled library is empty." : {
+      "comment" : "Bundled-library sheet: shown when the bundled resource has no items",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同梱ライブラリは空です。"
+          }
+        }
+      }
+    },
+    "The checklists file could not be read, so the checklists were reset to the defaults." : {
+      "comment" : "Alert message (first sentence): Checkup.json could not be read",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チェックリストのファイルを読み込めなかったため、チェックリストを既定の内容に戻しました。"
+          }
+        }
+      }
+    },
+    "The current encoding (%@) is not Unicode. Saving as UTF-8 is recommended." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のエンコーディング（%@）はUnicodeではありません。UTF-8での保存を推奨します。"
+          }
+        }
+      }
+    },
+    "The document was not saved because it contains characters that cannot be represented in %@." : {
+      "comment" : "Save failure alert: description. %@ is an encoding display name such as CP932 (Windows)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@で表現できない文字が含まれているため、保存されませんでした。"
+          }
+        }
+      }
+    },
+    "The encoding of this file could not be detected automatically. Choose an encoding to open it with." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このファイルのエンコーディングを自動判定できませんでした。開くエンコーディングを選択してください。"
+          }
+        }
+      }
+    },
+    "The encoding was guessed as Shift JIS. Please choose CP932 or MacJapanese." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エンコーディングをシフトJISと推測しました。CP932とMacJapaneseのいずれかを選択してください。"
+          }
+        }
+      }
+    },
+    "The file could not be interpreted as %@." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを%@として解釈できませんでした。"
+          }
+        }
+      }
+    },
+    "The file that could not be read could not be kept." : {
+      "comment" : "Alert message (second sentence): the backup copy failed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み込めなかったファイルは残せませんでした。"
+          }
+        }
+      }
+    },
+    "The file that could not be read was kept as “%@”." : {
+      "comment" : "Alert message (second sentence): %@ is the backup file name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み込めなかったファイルは「%@」として残してあります。"
+          }
+        }
+      }
+    },
+    "The font file could not be opened." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このフォントファイルを開けませんでした。"
+          }
+        }
+      }
+    },
+    "The formatting sets file could not be read, so the formatting sets were reset to the defaults." : {
+      "comment" : "Alert message (first sentence): FormattingSets.json could not be read",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セットのファイルを読み込めなかったため、整形セットを既定の内容に戻しました。"
+          }
+        }
+      }
+    },
+    "The pattern is too complex for this text, so the search was stopped partway." : {
+      "comment" : "Regex runtime error (find panel, checkup, formatting): PCRE2 match/depth/heap limit exceeded",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パターンが複雑すぎるため、検索を途中で中止しました。"
+          }
+        }
+      }
+    },
+    "The pattern is valid." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パターンは有効です。"
+          }
+        }
+      }
+    },
+    "The same item already exists in Ukigami 9." : {
+      "comment" : "Migration window: tooltip on a grayed-out (duplicate) row",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同じ項目が浮紙９にすでにあります。"
+          }
+        }
+      }
+    },
+    "The script is valid." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクリプトは有効です。"
+          }
+        }
+      }
+    },
+    "The Stock file could not be read, so the Stock was reset to the defaults." : {
+      "comment" : "Alert message (first sentence): Stock.json could not be read",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストックのファイルを読み込めなかったため、ストックを既定の内容に戻しました。"
+          }
+        }
+      }
+    },
+    "Theme" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマ"
+          }
+        }
+      }
+    },
+    "Theme base size: %lld pt" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマの基準サイズ: %lld pt"
+          }
+        }
+      }
+    },
+    "Thin Space" : {
+      "comment" : "Tools > Input submenu: U+2009",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "細いスペース"
+          }
+        }
+      }
+    },
+    "This check item has already been added." : {
+      "comment" : "Bundled-library sheet: tooltip on a grayed-out (already added) row",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このチェック項目は追加済みです。"
+          }
+        }
+      }
+    },
+    "This file contains more than one font. Choose the one to check against." : {
+      "comment" : "Message of the face chooser sheet for .ttc and other multi-face font files",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このファイルには複数のフォントが入っています。検査に使うフォントを選んでください。"
+          }
+        }
+      }
+    },
+    "This file could not be interpreted as text in any supported encoding." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このファイルは、対応しているどのエンコーディングでもテキストとして解釈できませんでした。"
+          }
+        }
+      }
+    },
+    "This font has no Unicode character map (cmap)." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このフォントにはUnicodeの文字マップ（cmap）がありません。"
+          }
+        }
+      }
+    },
+    "This name is already in use." : {
+      "comment" : "Set name sheet: shown under the field when the entered name collides",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この名前は使われています"
+          }
+        }
+      }
+    },
+    "Three-Per-Em Space" : {
+      "comment" : "Tools > Input submenu: U+2004",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/3スペース"
+          }
+        }
+      }
+    },
+    "Tools" : {
+      "comment" : "Menu bar: Tools menu title",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツール"
+          }
+        }
+      }
+    },
+    "Trim Clipboard Text" : {
+      "comment" : "Tools menu: trim leading/trailing whitespace from the clipboard text",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボードのテキストをトリム"
+          }
+        }
+      }
+    },
+    "Ukigami 8 Check Items" : {
+      "comment" : "Name of the folder that imported check items are collected into",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８チェック項目"
+          }
+        }
+      }
+    },
+    "Ukigami 8 Formatting Items" : {
+      "comment" : "Name of the stock folder that imported Ukigami 8 formatting items are collected into",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８整形項目"
+          }
+        }
+      }
+    },
+    "Ukigami 8 Formatting Sets" : {
+      "comment" : "Name of the group that imported formatting sets are collected into",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８整形セット"
+          }
+        }
+      }
+    },
+    "Ukigami 8 Settings Found" : {
+      "comment" : "First launch notice alert title (shown once when Ukigami 8 settings exist)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定が見つかりました"
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取り消す"
+          }
+        }
+      }
+    },
+    "Unicode" : {
+      "comment" : "Regex insert menu: category",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode"
+          }
+        }
+      }
+    },
+    "Unicode Property" : {
+      "comment" : "Regex insert menu: \\p{ }",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicodeプロパティ"
+          }
+        }
+      }
+    },
+    "Unpaired Smart Double Quotation Marks" : {
+      "comment" : "Checkup panel: default check item name",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スマート二重引用符 非ペア"
+          }
+        }
+      }
+    },
+    "Unsaved changes — click to save, revert, or save as" : {
+      "comment" : "Format panel: tooltip on the unsaved badge next to the set popup",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未保存の変更があります。クリックで保存・元に戻す・別名で保存"
+          }
+        }
+      }
+    },
+    "Unsaved changes and undo history will be discarded." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未保存の変更と取り消し（Undo）履歴は破棄されます。"
+          }
+        }
+      }
+    },
+    "Unsaved…" : {
+      "comment" : "Format panel: unsaved badge next to the set popup (click to save, revert, or save as)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未保存…"
+          }
+        }
+      }
+    },
+    "Up to %lld matches" : {
+      "comment" : "Settings > Tools > Checkup Panel: items with this many matches or fewer are expanded after a check",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Up to %lld match"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Up to %lld matches"
+                }
+              }
+            }
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件以下"
+          }
+        }
+      }
+    },
+    "Update" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新"
+          }
+        }
+      }
+    },
+    "Uppercase Letter" : {
+      "comment" : "Regex insert menu: \\p{Lu}",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大文字"
+          }
+        }
+      }
+    },
+    "Use CR for MacJapanese" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MacJapaneseはCRに置換する"
+          }
+        }
+      }
+    },
+    "Use CRLF for CP932" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CP932はCRLFに置換する"
+          }
+        }
+      }
+    },
+    "Use editor font size and line spacing" : {
+      "comment" : "Print panel accessory: checkbox; when on, the print uses the editor's font size and line spacing",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディタの文字サイズと行間を使う"
+          }
+        }
+      }
+    },
+    "Use gray for invisible characters" : {
+      "comment" : "Settings > Tools: toggle for the field invisibles color",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不可視文字をグレーにする"
+          }
+        }
+      }
+    },
+    "Use Selection for Find" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択部分を検索に使用"
+          }
+        }
+      }
+    },
+    "Use system selection color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択色にシステムカラーを使う"
+          }
+        }
+      }
+    },
+    "User Set" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セット"
+          }
+        }
+      }
+    },
+    "User set deleted" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整形セット削除"
+          }
+        }
+      }
+    },
+    "User-determined" : {
+      "comment" : "Status bar encoding popover: encoding was chosen by the user",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザ判定"
+          }
+        }
+      }
+    },
+    "UTF-8" : {
+
+    },
+    "UTF-8 (with BOM)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UTF-8 (BOM付き)"
+          }
+        }
+      }
+    },
+    "UTF-16 (with BOM)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UTF-16 (BOM付き)"
+          }
+        }
+      }
+    },
+    "UTF-16 BE" : {
+
+    },
+    "UTF-16 LE" : {
+
+    },
+    "Verify" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検証"
+          }
+        }
+      }
+    },
+    "Vertical Punctuation" : {
+      "comment" : "Checkup default item name: CJK Compatibility Forms used for vertical writing",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "縦組用約物"
+          }
+        }
+      }
+    },
+    "Vertical Tab (VT)" : {
+      "comment" : "Invisible glyph row: U+000B (Word manual line break)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直タブ(VT)"
+          }
+        }
+      }
+    },
+    "View" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
+          }
+        }
+      }
+    },
+    "Warn If Clipboard Text Is Trimmable" : {
+      "comment" : "Tools menu: toggle a warning when copied text starts or ends with whitespace",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボードのテキストがトリム可能なら警告"
+          }
+        }
+      }
+    },
+    "Warn when saving in a non-Unicode encoding" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非Unicodeで保存するとき警告する"
+          }
+        }
+      }
+    },
+    "When off, files opened as CP932, MacJapanese, or ASCII are saved in the same encoding." : {
+      "comment" : "Settings > Save > Encoding: caption under the save-as-UTF-8 toggle",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフにするとCP932 / MacJapanese / ASCIIは同じエンコーディングで保存します。"
+          }
+        }
+      }
+    },
+    "Whitespace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空白文字"
+          }
+        }
+      }
+    },
+    "Whole Match" : {
+      "comment" : "Regex insert menu: $0",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マッチ全体"
+          }
+        }
+      }
+    },
+    "Window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウ"
+          }
+        }
+      }
+    },
+    "Window Groups" : {
+      "comment" : "Window menu: submenu for saved window layouts",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウグループ"
+          }
+        }
+      }
+    },
+    "Word Boundary" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "単語の境界"
+          }
+        }
+      }
+    },
+    "Word Character" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "単語構成文字"
+          }
+        }
+      }
+    },
+    "Wrap Around" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "折り返す"
+          }
+        }
+      }
+    },
+    "Wrap Lines" : {
+      "comment" : "View menu: toggle soft line wrapping in the editor",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行を折り返す"
+          }
+        }
+      }
+    },
+    "Writing Systems" : {
+      "comment" : "Checkup library: name of the bundled default folder holding the Roman numerals / Greek / Cyrillic items",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字体系"
+          }
+        }
+      }
+    },
+    "You can import the settings from Ukigami 8 anytime by choosing “Import Ukigami 8 Settings…” from the application menu. You can select which items to import, and redo the import as many times as you like." : {
+      "comment" : "First launch notice alert message (guidance only; the migration window is not opened automatically)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定は、アプリケーションメニューの「浮紙８の設定を取り込む…」からいつでも取り込めます。取り込む項目は選択でき、何度でもやり直せます。"
+          }
+        }
+      }
+    },
+    "Zero or More Times" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0回以上"
+          }
+        }
+      }
+    },
+    "Zero or More Times (Lazy)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0回以上（最短一致）"
+          }
+        }
+      }
+    },
+    "Zero or One Time" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0回または1回"
+          }
+        }
+      }
+    },
+    "Zero Width Character" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ幅文字"
+          }
+        }
+      }
+    },
+    "Zero-Width Space" : {
+      "comment" : "Tools > Input submenu: U+200B",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ幅スペース"
+          }
+        }
+      }
+    },
+    "Zoom" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡大/縮小"
+          }
+        }
+      }
+    },
+    "Ukigami 8 settings were found, but they could not be read." : {
+      "comment" : "Migration window: legacy files exist but reading failed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定は見つかりましたが、読み込めませんでした。"
+          }
+        }
+      }
+    },
+    "Quit Ukigami, open it again, and try importing once more." : {
+      "comment" : "Migration window: advice shown when legacy files could not be read",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙を終了してから開き直し、もう一度取り込んでください。"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "comment" : "Legacy import read error. 1: file name, 2: error message",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@：%2$@"
+          }
+        }
+      }
+    },
+    "Some Ukigami 8 settings could not be read: %@" : {
+      "comment" : "Migration window note: some legacy files could not be read (file names)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙８の設定の一部を読み込めませんでした：%@"
+          }
+        }
+      }
+    },
+    "Move Ukigami to the Applications folder" : {
+      "comment" : "Launch alert title when running translocated (opened right after download)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙をアプリケーションフォルダへ移動してください"
+          }
+        }
+      }
+    },
+    "Quit" : {
+      "comment" : "Launch translocation alert: quit button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了"
+          }
+        }
+      }
+    },
+    "Continue Anyway" : {
+      "comment" : "Launch translocation alert: continue button",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このまま続ける"
+          }
+        }
+      }
+    },
+    "For security, macOS runs apps obtained from the internet from a copy in a temporary location until you move them in the Finder." : {
+      "comment" : "Translocation alert body, paragraph 2 (reason)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOSは安全のため、インターネットから入手したアプリをFinderで移動するまでは、元の場所ではなく一時的な場所に置いたコピーから起動します。"
+          }
+        }
+      }
+    },
+    "Move Ukigami again in the Finder" : {
+      "comment" : "Translocation alert title (original location is inside the Applications folder)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙をFinderで移動し直してください"
+          }
+        }
+      }
+    },
+    "Quit Ukigami, move it to the Applications folder in the Finder, and then open it again. Also, make sure to move it by itself, not together with other apps." : {
+      "comment" : "Translocation alert body, paragraph 3 (original location is outside the Applications folder)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙を終了し、Finderでアプリケーションフォルダへ移動してから、もう一度開いてください。さらに、ほかのアプリと一緒ではなく、1つずつ移動することにも注意してください。"
+          }
+        }
+      }
+    },
+    "Quit Ukigami, move it to the Applications folder in the Finder, and then open it again. If it's already in the Applications folder, move it to the Desktop and back again in the Finder. Also, make sure to move it by itself, not together with other apps." : {
+      "comment" : "Translocation alert body, paragraph 3 (original location unknown)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙を終了し、Finderでアプリケーションフォルダへ移動してから、もう一度開いてください。すでにアプリケーションフォルダにある場合は、Finderでいったんデスクトップへ移動してから戻してください。さらに、ほかのアプリと一緒ではなく、1つずつ移動することにも注意してください。"
+          }
+        }
+      }
+    },
+    "Ukigami is in the Applications folder, but it was moved there in a way that doesn't meet Apple's requirements. Quit Ukigami, move it to the Desktop in the Finder, move it back to the Applications folder, and then open it again. Also, make sure to move it by itself, not together with other apps." : {
+      "comment" : "Translocation alert body, paragraph 3 (original location is inside the Applications folder)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浮紙はアプリケーションフォルダにありますが、Appleの条件を満たさない方法で移動されています。浮紙を終了し、Finderでいったんデスクトップへ移動してからアプリケーションフォルダへ戻し、もう一度開いてください。さらに、ほかのアプリと一緒ではなく、1つずつ移動することにも注意してください。"
+          }
+        }
+      }
+    },
+    "Ukigami is running from a temporary location because it was opened right after being downloaded." : {
+      "comment" : "Translocation alert body, paragraph 1",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードした直後のため、浮紙は一時的な場所から起動しています。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,144 @@
+{
+  "checkItems" : [
+    {
+      "folder" : {
+        "id" : "92D03457-E91E-4B94-8DC4-3B198C59DC1C",
+        "isExpanded" : true,
+        "items" : [
+          {
+            "id" : "81D2ED61-14E8-4D08-82A9-4AA7385C31C5",
+            "item" : {
+              "id" : "D9893925-3706-471C-BEAF-804BF8526F41",
+              "isDefault" : false,
+              "isEnabled" : false,
+              "name" : "！？直後に全角スペースなし",
+              "note" : "直後に全角スペースがない「全角の！または？」にマッチする。直後が約物や行末の場合はマッチしないようにしている",
+              "regex" : "[！？](?![　！？（）［］｛｝「」『』〈〉《》〔〕【】〘〙〖〗｢｣“”‘’()\\[\\]{}、。，．・：；…‥―─—〜～]|$)"
+            }
+          },
+          {
+            "id" : "77CBD595-EFDC-4303-8FDD-1AA31CD416D4",
+            "item" : {
+              "id" : "C36C72EC-D9C3-4EB2-869D-22ADCC963027",
+              "isDefault" : false,
+              "isEnabled" : false,
+              "name" : "EMスペース",
+              "note" : "Wordで感嘆符等直後のアキを（ぶら下げにする目的で）EMスペースにしている場合がある",
+              "regex" : "\\x{2003}"
+            }
+          },
+          {
+            "id" : "6E499FE3-FCB0-498A-B6FB-7416938B5985",
+            "item" : {
+              "id" : "D9EBD901-3913-4BDA-8AE6-6F6BBF06F377",
+              "isDefault" : false,
+              "isEnabled" : false,
+              "name" : "バックスラッシュ",
+              "note" : "Windows環境では¥記号としてバックスラッシュが入力されている場合がある",
+              "regex" : "\\x{005C}"
+            }
+          }
+        ],
+        "name" : "チェック項目サンプル"
+      },
+      "type" : "folder"
+    }
+  ],
+  "items" : [
+    {
+      "folder" : {
+        "id" : "00675EB8-8881-4F0C-B1B5-72C416FA3E1F",
+        "isExpanded" : true,
+        "name" : "整形項目サンプル",
+        "steps" : [
+          {
+            "id" : "C4CB8F92-638D-4971-A4A7-AA9DBAD9C7BB",
+            "step" : {
+              "find" : "\\R\\R\\R+",
+              "isEnabled" : true,
+              "kind" : "RegEx: PCRE",
+              "name" : "空行を1行にする",
+              "note" : "連続した複数の空行を1行だけにする",
+              "replace" : "\\n\\n"
+            }
+          },
+          {
+            "id" : "FC745E31-83CD-4F55-B10A-7CB2CF5AAA5F",
+            "step" : {
+              "find" : "\\R\\R+",
+              "isEnabled" : true,
+              "kind" : "RegEx: PCRE",
+              "name" : "空行を削除",
+              "note" : "空行をすべて削除",
+              "replace" : "\\n"
+            }
+          },
+          {
+            "id" : "90D62636-A89A-46CE-A20D-CA62CD4D6D1F",
+            "step" : {
+              "find" : "\\x{2003}",
+              "isEnabled" : true,
+              "kind" : "RegEx: PCRE",
+              "name" : "EMスペースを全角スペースに",
+              "note" : "Wordで感嘆符等直後のアキを（ぶら下げにする目的で）EMスペースにしている場合がある。Adobe DTPではEMスペースが行分割禁止になり支障があるので、全角スペースに置換する",
+              "replace" : "\\x{3000}"
+            }
+          },
+          {
+            "id" : "CC22C695-7F29-4F7A-A9C4-13300F71EEB4",
+            "step" : {
+              "find" : "\"(.+?)\"",
+              "isEnabled" : true,
+              "kind" : "RegEx: PCRE",
+              "name" : "スマート引用符にする",
+              "note" : "ストレート引用符のペアをスマート引用符のペアに置換する",
+              "replace" : "“$1”"
+            }
+          },
+          {
+            "id" : "49CC0A30-1A99-4C10-8C3D-52EB0EF064FD",
+            "step" : {
+              "find" : "^(?!.*●●●).*\\R",
+              "isEnabled" : true,
+              "kind" : "RegEx: PCRE",
+              "name" : "●●●を含まない行を削除する",
+              "note" : "特定の文字を含まない行を削除する。●●●を特定の文字に書き換えて使う"
+            }
+          },
+          {
+            "id" : "5337F5B4-99E7-456F-9DED-E6FD99DE8A01",
+            "step" : {
+              "find" : "[\\s　]+\\z",
+              "isEnabled" : true,
+              "kind" : "RegEx: PCRE",
+              "name" : "処理範囲末尾の空白文字をを削除",
+              "note" : "検索置換対象の範囲の末尾にある空白文字（改行を含む）を削除"
+            }
+          },
+          {
+            "id" : "F33F9871-1F39-4D47-B1FD-BAC9EEB246A8",
+            "step" : {
+              "find" : "my @finds = ('（1）','（2）','（3）','（4）','（5）','（6）','（7）','（8）','（9）','（10）','（11）','（12）','（13）','（14）','（15）','（16）','（17）','（18）','（19）','（20）');\nmy @replaces = ('⑴','⑵','⑶','⑷','⑸','⑹','⑺','⑻','⑼','⑽','⑾','⑿','⒀','⒁','⒂','⒃','⒄','⒅','⒆','⒇');\n\nfor (my $i = 0; $i <= $#finds; $i++){\n  s\/$finds[$i]\/$replaces[$i]\/g;\n}",
+              "isEnabled" : true,
+              "kind" : "RegEx: Perl",
+              "name" : "括弧付き数字→括弧数字",
+              "note" : "【Perl】全角括弧＋欧文数字を括弧数字に置換"
+            }
+          },
+          {
+            "id" : "9CC920AB-D6A2-408F-98B8-F41E749A1CA1",
+            "step" : {
+              "find" : "my @finds = ('（１）','（２）','（３）','（４）','（５）','（６）','（７）','（８）','（９）','（10）','（11）','（12）','（13）','（14）','（15）','（16）','（17）','（18）','（19）','（20）');\nmy @replaces = ('⑴','⑵','⑶','⑷','⑸','⑹','⑺','⑻','⑼','⑽','⑾','⑿','⒀','⒁','⒂','⒃','⒄','⒅','⒆','⒇');\n\nfor (my $i = 0; $i <= $#finds; $i++){\n  s\/$finds[$i]\/$replaces[$i]\/g;\n}",
+              "isEnabled" : true,
+              "kind" : "RegEx: Perl",
+              "name" : "括弧付き数字（1桁全角）→括弧数字",
+              "note" : "【Perl】全角括弧＋数字（1桁全角）を括弧数字に置換"
+            }
+          }
+        ]
+      },
+      "type" : "folder"
+    }
+  ],
+  "version" : 3
+}

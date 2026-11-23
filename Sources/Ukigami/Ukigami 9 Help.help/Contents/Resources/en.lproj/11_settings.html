@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Settings">
+<title>Settings</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Settings</p>
+<h1>Settings</h1>
+
+<p>Choose Ukigami 9 &gt; Settings... (<kbd>⌘,</kbd>) to open the Settings window. Use the tabs at the top of the window to switch between panes. Changes take effect immediately; there is no save command.</p>
+
+<h2>Open</h2>
+<p>Settings for opening files.</p>
+<dl>
+  <dt>Convert all line endings to LF</dt>
+  <dd>Convert the line endings of opened documents to LF. On by default (<a href="03_encoding.html">Encodings and Line Endings</a>).</dd>
+  <dt>Compose combining characters when possible</dt>
+  <dd>Compose combining character sequences in opened documents that can be composed into a single character. CJK compatibility ideographs are not changed. On by default.</dd>
+  <dt>Always open documents in tabs</dt>
+  <dd>Open files and new documents as tabs in the frontmost window instead of in new windows. On by default.</dd>
+</dl>
+<h3>Checkup Panel</h3>
+<dl>
+  <dt>Check for specific characters</dt>
+  <dd>Check the whole text when a file is opened, and show the Checkup panel if anything is found. Off by default.</dd>
+  <dt>Checklist</dt>
+  <dd>Choose the checklist used by the setting above. If you choose Selected Checklist, the checklist selected in the Checkup panel at that time is used.</dd>
+</dl>
+
+<h2>Save</h2>
+<p>Settings for the line endings and encoding used when saving files. For details, see <a href="03_encoding.html">Encodings and Line Endings</a>.</p>
+<h3>Line Endings</h3>
+<dl>
+  <dt>Convert all line endings</dt>
+  <dd>Choose the line endings used when saving: LF, CRLF, CR, or Keep as-is. The default is LF.</dd>
+  <dt>Use CRLF for CP932</dt>
+  <dd>When saving in CP932, use CRLF regardless of the setting above. On by default.</dd>
+  <dt>Use CR for MacJapanese</dt>
+  <dd>When saving in MacJapanese, use CR regardless of the setting above. On by default.</dd>
+</dl>
+<h3>Encoding</h3>
+<dl>
+  <dt>Save non-Unicode as UTF-8</dt>
+  <dd>Save files opened as CP932, MacJapanese, and so on as UTF-8. When off, CP932, MacJapanese, and ASCII files are saved in the same encoding. On by default.</dd>
+  <dt>Warn when saving in a non-Unicode encoding</dt>
+  <dd>When you try to save a file in a non-Unicode encoding, ask whether to save it as UTF-8. On by default.</dd>
+  <dt>Add encoding extended attribute</dt>
+  <dd>Write an encoding extended attribute to saved files. It helps detection the next time the file is opened. On by default.</dd>
+</dl>
+
+<h2>Appearance</h2>
+<p>Set the combination of typeface, font size, colors, and so on for the text as a “theme.” Choose the theme to use here or from View &gt; Theme.</p>
+<dl>
+  <dt>Theme</dt>
+  <dd>Choose the theme to use. Presets are themes that come with Ukigami and can’t be changed. To change one, click Duplicate theme; the copy appears under My Themes and can be edited. Delete a theme you no longer need with Delete theme.</dd>
+  <dt>Font</dt>
+  <dd>Set the typeface (font and style) and font size of the text. You can also search by font name.</dd>
+  <dt>Layout</dt>
+  <dd>Set the line spacing and tab width. Use Tab width unit to choose whether the tab width is based on Space, 1/2 em, or 1 em. With 1 em, tab guides line up with fullwidth characters.</dd>
+  <dt>Colors</dt>
+  <dd>Set the colors of Text, Background, Cursor, Selection, Current line highlight, Invisible Characters, and Tab Guides.</dd>
+</dl>
+
+<h2>Invisible Characters</h2>
+<p>Choose which symbol is used to show each invisible character. Click a candidate symbol to choose it.</p>
+<ul>
+  <li>Spaces lists the Latin space, no-break space, fullwidth space, and others; Tab and Line Breaks lists the tab, line breaks, form feed, and others.</li>
+  <li>Click Restore Defaults to return everything to the defaults.</li>
+  <li>Invisible characters are shown and hidden from the View menu. Their color is set in the theme (Appearance pane).</li>
+</ul>
+
+<h2>Tools</h2>
+<h3>Checkup Panel</h3>
+<dl>
+  <dt>Detect automatically when the panel opens</dt>
+  <dd>Start a check as soon as the Checkup panel opens. Off by default. When off, click the Check button in the Checkup panel to run a check.</dd>
+  <dt>Compose combining character sequences when possible while checking</dt>
+  <dd>Before a check starts, compose combining character sequences in the text that can be composed into a single character. On by default.</dd>
+  <dt>Expand detected items</dt>
+  <dd>After a check, automatically expand check items with this many matches or fewer. Choose Don’t expand to keep them all closed. The default is up to 5 matches.</dd>
+</dl>
+<h3>Find, Formatting &amp; Checkup Panels</h3>
+<dl>
+  <dt>Color regular expressions</dt>
+  <dd>Show regular expressions in color in the Find panel’s find and replacement fields and in the fields of the formatting item and check item editors. On by default.</dd>
+  <dt>Use gray for invisible characters</dt>
+  <dd>When regular expressions aren’t colored, show invisible characters in entry fields in gray instead of light red. Off by default.</dd>
+</dl>
+
+<h2>Shortcuts</h2>
+<p>Change the keyboard shortcuts of menu items.</p>
+<ol class="steps">
+  <li>In Menu, choose the menu you want to change (File through Window).</li>
+  <li>Click the shortcut field of the item you want to change.</li>
+  <li>Press the new keys you want to assign.</li>
+</ol>
+<ul>
+  <li>To remove a shortcut, click the field and press <kbd>delete</kbd>. To cancel, press <kbd>esc</kbd>.</li>
+  <li>Keys without <kbd>⌘</kbd>, <kbd>control</kbd>, or <kbd>option</kbd> can’t be assigned, except function keys.</li>
+  <li>If you assign the same keys as another item, the name of the conflicting item is shown in red. Change one of them.</li>
+  <li>Click Restore All Defaults to return all shortcuts to the defaults.</li>
+</ul>
+</body>
+</html>

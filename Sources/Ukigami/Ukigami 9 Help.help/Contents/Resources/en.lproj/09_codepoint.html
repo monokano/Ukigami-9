@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Codepoint Panel">
+<title>Codepoint Panel</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Codepoint Panel</p>
+<h1>Codepoint Panel</h1>
+
+<p>The Codepoint panel looks up the codepoints of characters (their Unicode numbers, such as U+3042). It can also do the reverse and create characters from codepoints. Choose Tools &gt; Codepoint Panel (<kbd>⌘U</kbd>) to open it.</p>
+
+<h2>Looking up the codepoints of selected characters</h2>
+<ol class="steps">
+  <li>Select the characters you want to look up in the text.</li>
+  <li>Open the Codepoint panel. If it is already open, click Update.</li>
+</ol>
+<p>The upper part of the panel lists the selected characters one by one with their codepoints. The name of the target document window is also shown.</p>
+<ul>
+  <li>Variation selectors attached to emoji, combining characters, and the like are shown separately. You can see how many characters something that looks like a single character actually consists of.</li>
+  <li>Invisible characters such as spaces and tabs are shown with the same symbols as invisible characters in the text.</li>
+  <li>Up to the first 15 are shown.</li>
+</ul>
+<div class="note">
+  <strong>Note</strong>
+  Changing the selection in the text doesn’t update the display automatically. To look up other characters, click Update.
+</div>
+
+<h3>Copying codepoints</h3>
+<ul>
+  <li>Click a character to copy its codepoint.</li>
+  <li>Click Copy All to copy all the codepoints shown.</li>
+</ul>
+<p>Choose the format to copy in Copy Format.</p>
+<dl>
+  <dt>XXXX</dt>
+  <dd>The number only. Example: <code>3042</code></dd>
+  <dt>U+XXXX</dt>
+  <dd>The common Unicode notation. Example: <code>U+3042</code></dd>
+  <dt>\x{XXXX}</dt>
+  <dd>Regular expression notation. Example: <code>\x{3042}</code>. Copy All joins them without separators, so you can paste the result into the Find panel’s find field and search with it.</dd>
+</dl>
+
+<h2>Creating characters from codepoints</h2>
+<p>Enter codepoints in the field in the lower part of the panel to see the characters.</p>
+<ul>
+  <li>You can enter <code>3042</code>, <code>U+3042</code>, or <code>\x{3042}</code>.</li>
+  <li>Separate several with spaces or commas, or write them one after another, to create several characters at once. You can also paste what you copied with Copy All above.</li>
+  <li>If an invalid codepoint is included, “Invalid codepoint” is shown.</li>
+</ul>
+<dl>
+  <dt>Copy</dt>
+  <dd>Copy the created characters to the clipboard.</dd>
+  <dt>Insert</dt>
+  <dd>Insert the created characters at the insertion point in the document. If text is selected, it is replaced.</dd>
+</dl>
+</body>
+</html>

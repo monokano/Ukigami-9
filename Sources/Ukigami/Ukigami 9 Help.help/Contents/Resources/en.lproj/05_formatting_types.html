@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Types of Formatting Items">
+<title>Types of Formatting Items</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › <a href="05_formatting.html">Formatting Panel</a> › Types of Formatting Items</p>
+<h1>Types of Formatting Items</h1>
+
+<p>Formatting items are either find-and-replace items you create yourself, or built-in items that come with Ukigami. Built-in items are added from the library (<a href="05_formatting_items.html">Editing Formatting Items</a>).</p>
+
+<h2 id="find-replace">Find &amp; replace</h2>
+<p>Finds the specified text and replaces it. Create one with “+” at the bottom of the main area. You can also add one from the library. The editor has the following fields.</p>
+<dl>
+  <dt>Name</dt>
+  <dd>The name shown in the list of formatting items. Required. Click Generate to create a name in the form “find ➡ replace” from the find and replace contents.</dd>
+  <dt>Find / Replace</dt>
+  <dd>The text to find and the replacement text.</dd>
+  <dt>Regular Expression</dt>
+  <dd>When selected, the find and replacement fields are treated as regular expressions. Regular expressions are written the same way as in the Find panel (<a href="04_find.html">Find Panel</a>).</dd>
+  <dt>Ignore Case</dt>
+  <dd>Search without distinguishing uppercase and lowercase letters.</dd>
+  <dt>Verify</dt>
+  <dd>Check the regular expression for errors.</dd>
+  <dt>Note</dt>
+  <dd>Leave a memo. It doesn’t affect how the item runs.</dd>
+</dl>
+
+<h3>Processing with Perl</h3>
+<p>If you choose Perl under Regular Expression, the text is processed by the Perl script written in the Script field. Use it for processing that is hard to express with PCRE2.</p>
+<p>The script runs reading the text line by line (the same as <code>perl -pe</code>), using the perl included with macOS. It is stopped if it doesn’t finish within 10 seconds.</p>
+
+<h2>Built-in items in the library</h2>
+<p>In the library, built-in items are grouped into categories.</p>
+<dl>
+  <dt>Breaks</dt>
+  <dd>Replace page breaks with empty lines, replace soft line breaks with LF, and so on.</dd>
+  <dt>Beginning of Line / End of Line</dt>
+  <dd>Delete whitespace at the beginning or end of lines, and so on.</dd>
+  <dt>Bracket / Punctuation</dt>
+  <dd>Make brackets fullwidth or proportional, resolve vertical punctuation, and so on.</dd>
+  <dt>Ideograph</dt>
+  <dd>Resolve CJK radicals and Kangxi radicals, convert between CJK compatibility ideographs and ideographs with variation selectors, and so on.</dd>
+  <dt>Kana</dt>
+  <dd>Replace halfwidth kana with fullwidth, fix dakuten and handakuten, and so on.</dd>
+  <dt>Alphabet / Digit</dt>
+  <dd>Make everything fullwidth or proportional, make only single digits fullwidth, fix circled digits, and so on.</dd>
+  <dt>Between Full And Proportional</dt>
+  <dd>Delete spaces between Japanese and Latin text.</dd>
+</dl>
+<p>There are also these items that don’t belong to a category.</p>
+<dl>
+  <dt>Compose a Combining Character Sequence</dt>
+  <dd>Composes combining character sequences that can be composed into a single character. CJK compatibility ideographs are not changed.</dd>
+  <dt>Merge Duplicate Rows</dt>
+  <dd>When consecutive lines have the same contents, merges them into one line. Identical lines that are apart from each other aren’t merged.</dd>
+</dl>
+
+<h2>Checkup Warning Characters</h2>
+<p>Examines the text using a checklist from the Checkup panel. The text isn’t changed. If anything is found, the Checkup panel opens after formatting runs so you can review what was found.</p>
+<p>In the library, choose the checklist to use when adding it. If you choose Selected Checklist, the checklist selected in the Checkup panel at that time is used. For the Checkup panel, see <a href="06_checkup.html">Checkup Panel</a>.</p>
+
+<h2>Calling another formatting set</h2>
+<p>Calls another formatting set as a single formatting item. If you put steps you use repeatedly into one formatting set, you can reuse them in many other formatting sets.</p>
+<ul>
+  <li>In the library, choose the formatting set to call from User Set and add it.</li>
+  <li>The called formatting set runs with its <strong>saved contents</strong>. Unsaved changes aren’t used.</li>
+  <li>Formatting sets that call other formatting sets can’t be called (they appear unavailable in the library).</li>
+</ul>
+</body>
+</html>

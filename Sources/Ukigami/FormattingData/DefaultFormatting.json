@@ -1,0 +1,218 @@
+{
+  "items" : [
+    {
+      "group" : {
+        "id" : "6A49086B-23DF-4BCC-970D-33297E6F9309",
+        "isExpanded" : true,
+        "name" : "浮紙９サンプル",
+        "sets" : [
+          {
+            "id" : "9902D797-F749-47B3-8CAE-F9DBCB34CA5D",
+            "name" : "浮紙９ | ヨコ組 英数半角",
+            "savedSteps" : [
+              {
+                "isEnabled" : true,
+                "kind" : "UserSet",
+                "ref" : "2D36CE46-8A5E-4B3A-851D-A91019FC0C1B"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Breaks: AllToLineBreak"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "BOL: DelWhite"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "EOL: DelWhite"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Katakana: RepAllWithFull"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Kana: FixDakutenHandakuten"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: FixCircledDigits"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Bracket: RepAllWithFull"
+              },
+              {
+                "find" : "\\x{2003}",
+                "isEnabled" : true,
+                "kind" : "RegEx: PCRE",
+                "name" : "EMスペースを全角スペースに",
+                "note" : "Wordで感嘆符等直後のアキを（ぶら下げにする目的で）EMスペースにしている場合がある。Adobe DTPではEMスペースが行分割禁止になり支障があるので、全角スペースに置換する",
+                "replace" : "\\x{3000}"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Alphabet: RepAllWithProp"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: RepAllWithProp"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "CheckupWarningChar"
+              }
+            ]
+          },
+          {
+            "id" : "4E44EB07-2CDD-44CF-832F-659603DAF15A",
+            "name" : "浮紙９ | ヨコ組 数字1桁全角",
+            "savedSteps" : [
+              {
+                "isEnabled" : true,
+                "kind" : "UserSet",
+                "ref" : "2D36CE46-8A5E-4B3A-851D-A91019FC0C1B"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Breaks: AllToLineBreak"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "BOL: DelWhite"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "EOL: DelWhite"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Katakana: RepAllWithFull"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Kana: FixDakutenHandakuten"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: FixCircledDigits"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Bracket: RepAllWithFull"
+              },
+              {
+                "find" : "\\x{2003}",
+                "isEnabled" : true,
+                "kind" : "RegEx: PCRE",
+                "name" : "EMスペースを全角スペースに",
+                "note" : "Wordで感嘆符等直後のアキを（ぶら下げにする目的で）EMスペースにしている場合がある。Adobe DTPではEMスペースが行分割禁止になり支障があるので、全角スペースに置換する",
+                "replace" : "\\x{3000}"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Alphabet: RepAllWithProp"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: RepAllWithProp"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Alphabet: Rep1CharWithFull"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: RepOnlyOneWithFull"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "CheckupWarningChar"
+              }
+            ]
+          },
+          {
+            "id" : "24E85ABA-9867-4AF7-BAFC-47CB52669831",
+            "name" : "浮紙９ | タテ組",
+            "savedSteps" : [
+              {
+                "isEnabled" : true,
+                "kind" : "UserSet",
+                "ref" : "2D36CE46-8A5E-4B3A-851D-A91019FC0C1B"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Breaks: AllToLineBreak"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "BOL: DelWhite"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "EOL: DelWhite"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Katakana: RepAllWithFull"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Kana: FixDakutenHandakuten"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: FixCircledDigits"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Bracket: RepAllWithFull"
+              },
+              {
+                "find" : "\\x{2003}",
+                "isEnabled" : true,
+                "kind" : "RegEx: PCRE",
+                "name" : "EMスペースを全角スペースに",
+                "note" : "Wordで感嘆符等直後のアキを（ぶら下げにする目的で）EMスペースにしている場合がある。Adobe DTPではEMスペースが行分割禁止になり支障があるので、全角スペースに置換する",
+                "replace" : "\\x{3000}"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Alphabet: RepAllWithFull"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "Digit: RepOnlyTwoWithProp"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "CheckupWarningChar"
+              }
+            ]
+          },
+          {
+            "id" : "2D36CE46-8A5E-4B3A-851D-A91019FC0C1B",
+            "name" : "全セット共通",
+            "savedSteps" : [
+              {
+                "isEnabled" : true,
+                "kind" : "Compose: CombiningCharacterSequence"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "ResolveCJKRadicalAndKangxiRadical"
+              },
+              {
+                "isEnabled" : true,
+                "kind" : "ResolveVerticalPunctuation"
+              }
+            ]
+          }
+        ]
+      },
+      "type" : "group"
+    }
+  ],
+  "version" : 2
+}

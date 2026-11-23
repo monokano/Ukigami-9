@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Encodings and Line Endings">
+<title>Encodings and Line Endings</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Encodings and Line Endings</p>
+<h1>Encodings and Line Endings</h1>
+
+<p>Ukigami detects the encoding when you open a file, and decides the encoding and line endings according to your settings when you save. Both are shown at the right end of the status bar, and you are told in advance when saving will change them.</p>
+
+<h2>Supported encodings</h2>
+<dl>
+  <dt>Unicode</dt>
+  <dd>UTF-8, UTF-8 (with BOM), UTF-16 (with BOM)</dd>
+  <dt>Shift JIS family</dt>
+  <dd>CP932 (Windows), MacJapanese</dd>
+  <dt>Others</dt>
+  <dd>EUC-JP, JIS (ISO-2022-JP), ASCII</dd>
+</dl>
+<p>EUC-JP and JIS (ISO-2022-JP) are provided for reading old files; even if you open a file in one of these encodings, it is saved as UTF-8. You can save in ASCII.</p>
+
+<h2>Detection when opening a file</h2>
+<p>When you open a file, the encoding is determined in this order.</p>
+<ol class="steps">
+  <li><strong>BOM</strong>: If the file begins with a BOM, it is used.</li>
+  <li><strong>Extended attribute</strong>: If the file has an encoding extended attribute (com.apple.TextEncoding) and can be read correctly with that encoding, it is used.</li>
+  <li><strong>UTF-8</strong>: If the file can be read correctly as UTF-8, it is treated as UTF-8.</li>
+  <li><strong>Shift JIS family</strong>: If the file can be read correctly as only one of CP932 or MacJapanese, that encoding is used.</li>
+</ol>
+<p>If the file can be read as both CP932 and MacJapanese, a dialog asks which to use. Files created on Windows are normally CP932. Choosing the wrong one garbles characters such as circled numbers.</p>
+<p>If none of these methods can determine the encoding, a dialog asks you to choose an encoding to open the file with. Files that can’t be read as text in any encoding can’t be opened.</p>
+<div class="note">
+  <strong>Note</strong>
+  Automatic detection from the contents covers only UTF-8 and the Shift JIS family. EUC-JP, JIS (ISO-2022-JP), and UTF-16 files without a BOM are not detected automatically unless they have an extended attribute. After opening, <a href="#reopen">reopen them with the encoding specified</a>.
+</div>
+
+<h2>The status bar</h2>
+<p>The right end of the status bar shows the file’s encoding and line endings, such as “UTF-8 / LF”.</p>
+<p>When saving will change the file’s encoding or line endings, the before and after are shown, such as “CP932 (Windows) → UTF-8 / CRLF → LF”.</p>
+
+<h3>Encoding details</h3>
+<p>Click the encoding to see details.</p>
+<dl>
+  <dt>Encoding in current file</dt>
+  <dd>Shows the file’s encoding and how it was determined (Auto-detected, Extended attribute, Determined by BOM, or User-determined).</dd>
+  <dt>Encoding to be saved</dt>
+  <dd>When saving will change the encoding, shows the encoding that will be used and why.</dd>
+</dl>
+
+<h3>Line ending details</h3>
+<p>Click the line endings to see details.</p>
+<dl>
+  <dt>Line endings in current file</dt>
+  <dd>Shows the file’s line endings and how many there are. When several kinds are mixed, it shows “Mixed” along with the count of each kind.</dd>
+  <dt>Line endings in current document</dt>
+  <dd>Shows the line endings in the document being edited and how many there are. This differs from the file if line endings were converted to LF on opening, or if you pasted text with other line endings.</dd>
+  <dt>Line endings to be saved</dt>
+  <dd>When saving will change the line endings, shows the line endings that will be used and which setting causes it.</dd>
+</dl>
+
+<h3 id="reopen">Reopening with a specific encoding</h3>
+<p>If detection was wrong and the text is garbled, use “Reopen with encoding” in the encoding details to choose the correct encoding and reopen the file.</p>
+<ul>
+  <li>A file that can’t be read with the chosen encoding isn’t reopened.</li>
+  <li>Reopen a UTF-16 file without a BOM as “UTF-16 LE” or “UTF-16 BE”, matching its byte order. When you edit and save it, it is saved as “UTF-16 (with BOM)”.</li>
+  <li>If there are unsaved changes, you are asked whether to discard them.</li>
+  <li>Files detected by their BOM and files saved by Ukigami can’t be reopened, because there is no room for misdetection. Empty files can’t be reopened either.</li>
+</ul>
+
+<h2>Line endings</h2>
+<p>By default, line endings are converted to LF when you open a file (“Convert all line endings to LF” in the Open pane of Settings). The status bar keeps showing the file’s line endings, so you can still see the original line endings.</p>
+<p>The line endings used for saving are determined by the Line Endings settings in the Save pane of Settings.</p>
+<dl>
+  <dt>Convert all line endings</dt>
+  <dd>Choose LF, CRLF, CR, or Keep as-is. The default is LF.</dd>
+  <dt>Use CRLF for CP932</dt>
+  <dd>When saving in CP932, use CRLF regardless of the setting above. On by default.</dd>
+  <dt>Use CR for MacJapanese</dt>
+  <dd>When saving in MacJapanese, use CR regardless of the setting above. On by default.</dd>
+</dl>
+
+<h2>Encoding when saving</h2>
+<p>By default, files opened in a non-Unicode encoding such as CP932 or MacJapanese are saved as UTF-8 (“Save non-Unicode as UTF-8” in the Save pane of Settings).</p>
+<p>When this setting is off, CP932, MacJapanese, and ASCII files are saved in the same encoding. EUC-JP and JIS (ISO-2022-JP) files are saved as UTF-8 even when it is off.</p>
+
+<h3>Saving in a different encoding</h3>
+<p>In the save panel shown by File &gt; Save As..., you can choose the encoding, the line endings, and whether to add the encoding extended attribute. The values you choose here are used only for that save; later saves follow your settings.</p>
+
+<h3>Confirmation when saving in a non-Unicode encoding</h3>
+<p>When “Save non-Unicode as UTF-8” is off and you save a file in a non-Unicode encoding, a dialog asks whether to save it as UTF-8 or keep its encoding. If you don’t need this confirmation, turn off “Warn when saving in a non-Unicode encoding” in the Save pane of Settings.</p>
+
+<h3>Encoding extended attribute</h3>
+<p>By default, an encoding extended attribute (com.apple.TextEncoding) is written to saved files. This is the same mechanism TextEdit uses, and it helps detection the next time the file is opened. If you don’t need it, turn off “Add encoding extended attribute” in the Save pane of Settings. When it is off, any existing extended attribute is removed when saving.</p>
+
+<h2>Encoding Compatibility panel</h2>
+<p>Finds characters in the document that can’t be saved in CP932 (Windows), MacJapanese, or ASCII, and highlights them in the text. Choose Tools &gt; Encoding Compatibility Panel to open it.</p>
+<ol class="steps">
+  <li>In Encoding, choose the encoding you want to check. If the frontmost document uses one of the three, it is selected from the start.</li>
+  <li>Click Check Compatibility. Characters that can’t be saved are highlighted, and their count is shown.</li>
+  <li>Click Next or Previous to select them one by one.</li>
+</ol>
+<p>It also finds characters that can be saved but turn into different characters when the file is reopened. In CP932, for example, these include 〜 (wave dash), ‖, −, ¢, £, and ¬.</p>
+<ul>
+  <li>Editing the text clears the highlights and results. Click Check Compatibility again.</li>
+  <li>Changing the encoding clears the previous results.</li>
+</ul>
+
+<h3>When the text can’t be saved in the encoding</h3>
+<p>When you save, if there are characters that can’t be saved in the encoding you chose, the file isn’t saved and a dialog tells you so. Click the Check Compatibility button in the dialog to open the Encoding Compatibility panel with the problem characters highlighted. Fix the characters, or choose a different encoding and save again.</p>
+</body>
+</html>

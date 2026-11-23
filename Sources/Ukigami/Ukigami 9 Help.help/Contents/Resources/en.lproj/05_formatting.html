@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Formatting Panel">
+<title>Formatting Panel</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Formatting Panel</p>
+<h1>Formatting Panel</h1>
+
+<p>The Formatting panel runs several find-and-replace operations at once. Choose Tools &gt; Formatting Panel (<kbd>⌘0</kbd>) to open it.</p>
+<p>Each individual operation is called a “formatting item.” Formatting items are either find-and-replace items you create yourself, or built-in items that come with Ukigami. Formatting items run from top to bottom, in the order they appear in the panel.</p>
+<p>A sequence of formatting items is saved with a name as a “formatting set.” If you create a formatting set for each kind of manuscript, you can clean up manuscripts with the same steps every time just by choosing a set and running it.</p>
+
+<ul class="toc">
+  <li>
+    <a href="05_formatting_items.html">Editing Formatting Items
+      <span class="desc">Adding, reordering, and removing formatting items</span>
+    </a>
+  </li>
+  <li>
+    <a href="05_formatting_types.html">Types of Formatting Items
+      <span class="desc">Find &amp; replace, built-in items, calling another formatting set</span>
+    </a>
+  </li>
+  <li>
+    <a href="05_formatting_sets.html">Managing Formatting Sets
+      <span class="desc">Saving changes, creating sets, folders, exporting and importing</span>
+    </a>
+  </li>
+</ul>
+
+<h2>The panel</h2>
+<p>The left side of the panel is called the “sidebar,” and the right side the “main area.”</p>
+<dl>
+  <dt>Sidebar</dt>
+  <dd>Lists your formatting sets. Use the sidebar button at the upper left of the main area to show or hide it.</dd>
+  <dt>Main area</dt>
+  <dd>Shows the contents of the formatting set selected in the sidebar.</dd>
+</dl>
+<p>From top to bottom, the main area contains the following.</p>
+<dl>
+  <dt>Selection and Run</dt>
+  <dd>The button that runs formatting, and a checkbox that limits it to the selection.</dd>
+  <dt>The formatting set name and the Library button</dt>
+  <dd>The name of the selected formatting set. When the sidebar is hidden, it becomes a pop-up menu where you can choose a formatting set. The Library button <img class="icon" src="../shared/icons/plus.rectangle.png" alt=""> on the right opens the library for adding formatting items.</dd>
+  <dt>List of formatting items</dt>
+  <dd>The formatting items in the set, in the order they run. Formatting items that are unchecked don’t run.</dd>
+  <dt>“+”, “−”, and “…” at the bottom</dt>
+  <dd>Buttons for adding, removing, and duplicating formatting items.</dd>
+</dl>
+
+<h2>Running formatting</h2>
+<ol class="steps">
+  <li>Bring the document you want to format to the front.</li>
+  <li>In the Formatting panel, choose a formatting set.</li>
+  <li>Click Run.</li>
+</ol>
+<p>When formatting finishes, the result appears at the right end of each row in the list of formatting items.</p>
+<dl>
+  <dt>replaced</dt>
+  <dd>Means that formatting item changed the text.</dd>
+  <dt>none</dt>
+  <dd>Means that formatting item didn’t change the text.</dd>
+</dl>
+<p>A “Checkup Warning Characters” formatting item shows “detected” or “none.”</p>
+<p>To undo it after running, choose Edit &gt; Undo (<kbd>⌘Z</kbd>). One formatting run is undone as a whole.</p>
+
+<h3>Running from the keyboard</h3>
+<p>You can also run formatting with Tools &gt; Run Formatting (<kbd>⌘R</kbd>).</p>
+<div class="note">
+  <strong>Note</strong>
+  Run Formatting is available only while the Formatting panel is shown. This rule ensures you can see which formatting set will run before you run it.
+</div>
+
+<h3>Formatting only the selection</h3>
+<p>If you select the Selection checkbox before running, only the part selected in the text is formatted. When it is deselected, the whole document is formatted.</p>
+<p>This setting is shared with the Selection checkbox in the Checkup panel. Changing one changes the other.</p>
+
+<h3>Temporarily skipping formatting items</h3>
+<p>If there are formatting items you don’t want to run this time, uncheck them before running. Checking and unchecking items also counts as a change to the formatting set. For details, see <a href="05_formatting_sets.html">Managing Formatting Sets</a>.</p>
+</body>
+</html>

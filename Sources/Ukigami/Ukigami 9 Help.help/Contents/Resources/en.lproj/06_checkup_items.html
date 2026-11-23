@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Editing Check Items">
+<title>Editing Check Items</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › <a href="06_checkup.html">Checkup Panel</a> › Editing Check Items</p>
+<h1>Editing Check Items</h1>
+
+<p>This page explains how to add check items to a checklist and how to create your own. Changes made here are recorded as unsaved changes until you save them (<a href="06_checkup_lists.html#save">Saving changes</a>).</p>
+
+<h2>Adding built-in check items</h2>
+<p>Ukigami comes with check items that find characters that often cause trouble in desktop publishing. Built-in check items are added from the library.</p>
+<ol class="steps">
+  <li>Click the Library button <img class="icon" src="../shared/icons/plus.rectangle.png" alt=""> to the right of the checklist name. The library opens next to the panel, on its right.</li>
+  <li>Find the check item you want. You can also type part of a name in the Filter field at the top.</li>
+  <li>Double-click the check item. It is added right below the row selected in the list of check items.</li>
+</ol>
+<p>Drag from the library into the list of check items to add an item at any position. The library stays open after you add an item. To close it, click the Library button again or press <kbd>esc</kbd>.</p>
+
+<h3>Examples of built-in check items</h3>
+<dl>
+  <dt>Invisible characters</dt>
+  <dd>Control Character excluding a line break and tab, Zero Width Character, No-Break Space, Latin Space between Full and Proportional, and others.</dd>
+  <dt>Emoji</dt>
+  <dd>Emoji Variation Selector, Emoji Modifier, Regional Indicator Symbols, and others.</dd>
+  <dt>Characters prone to garbling and conversion leftovers</dt>
+  <dd>Replacement Character (U+FFFD), Private Use Area (PUA), CJK Compatibility Ideograph, CJK Radical / Kangxi Radical, Combining Characters, Separated Voiced / Semi-Voiced Sound Mark, Halfwidth Kana, and others.</dd>
+  <dt>Typing mistakes</dt>
+  <dd>Repeated Ideographic Full Stop / Comma / Katakana Middle Dot, Repeated Prolonged Sound Mark, Possible Mistyped Prolonged Sound Mark, Straight Quotation Marks, Unpaired Smart Double Quotation Marks, and others.</dd>
+  <dt>Writing systems</dt>
+  <dd>Roman numerals, Greek letters, and Cyrillic letters. Each item finds every character in that writing system (Roman numerals aren’t a writing system, but they’re included here on purpose). Some of these characters look like Latin letters, so you can also use these items to find such look-alikes.</dd>
+</dl>
+<p>The library also has categories of check items that find characters not included in specific fonts (named “フォントにない文字｜…”).</p>
+
+<h2>Creating a check item</h2>
+<ol class="steps">
+  <li>Click “+” at the bottom of the main area, or double-click Check Item... in the library. The check item editor opens.</li>
+  <li>Enter a name and a regular expression.</li>
+  <li>Click Save.</li>
+</ol>
+<dl>
+  <dt>Name</dt>
+  <dd>The name shown in the list of check items.</dd>
+  <dt>RegEx</dt>
+  <dd>Write the characters to find as a regular expression, the same way as in the Find panel (<a href="04_find.html">Find Panel</a>). However, uppercase and lowercase letters are always distinguished. You can enter syntax with the “@” button on the right.</dd>
+  <dt>Verify</dt>
+  <dd>Check the regular expression for errors.</dd>
+  <dt>Note</dt>
+  <dd>Leave a memo.</dd>
+</dl>
+<p>Check items you create have a purple <span class="mark-purple">◆</span> in front of their names.</p>
+
+<h3>Creating one based on a built-in check item</h3>
+<p>Built-in check items can’t be edited as they are. To make a variation, select one in the list of check items, then click Duplicate Selected Row from the “…” at the bottom of the main area. The duplicate becomes your own check item, which you can change.</p>
+
+<h2>Editing a check item</h2>
+<p>Double-click an item in the list of check items to open the editor. For built-in check items, you can only view the contents.</p>
+
+<h2>Turning on/off, reordering, and removing</h2>
+<dl>
+  <dt>Turn on/off</dt>
+  <dd>Select or deselect the check item’s checkbox. Unchecked check items aren’t searched for.</dd>
+  <dt>Reorder</dt>
+  <dd>Drag a row up or down.</dd>
+  <dt>Remove</dt>
+  <dd>Select a row, then click “−” at the bottom of the main area.</dd>
+  <dt>Duplicate</dt>
+  <dd>Select a row, then click Duplicate Selected Row from the “…” at the bottom of the main area.</dd>
+</dl>
+
+<h2>Exchanging items with the stock</h2>
+<p>If you save check items you create in the Stock panel, you can use them in other checklists too.</p>
+<ul>
+  <li><strong>Save to the stock</strong>: Select a check item you created, then choose Save to Stock from the “…” at the bottom of the main area. You can also drag it to the Check Items tab of the Stock panel.</li>
+  <li><strong>Add from the stock</strong>: Drag a check item from the Stock panel into the list of check items.</li>
+</ul>
+<p>Built-in check items can always be added from the library, so they can’t be saved to the stock. For details, see <a href="07_stock.html">Stock Panel</a>.</p>
+</body>
+</html>

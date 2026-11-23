@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="AppleTitle" content="Editing and Saving Documents">
+<title>Editing and Saving Documents</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<p class="breadcrumb"><a href="index.html">Ukigami 9 Help</a> › Editing and Saving Documents</p>
+<h1>Editing and Saving Documents</h1>
+
+<h2>Document tabs</h2>
+<p>You can keep several documents in one window as tabs.</p>
+<ul>
+  <li>Choose File &gt; New Tab (<kbd>⌘T</kbd>) to open a new tab.</li>
+  <li>Use Window &gt; Tabs to switch tabs. <kbd>⇧⌘1</kbd>–<kbd>⇧⌘8</kbd> go to the first through eighth tab from the left, and <kbd>⇧⌘9</kbd> goes to the last tab.</li>
+</ul>
+
+<h2>Window groups</h2>
+<p>A window group saves the positions and sizes of the document window and panels currently shown under a name, so you can restore the same arrangement later. Use it to switch your screen layout to suit the task at hand.</p>
+<ol class="steps">
+  <li>Arrange the document window and panels where you want them.</li>
+  <li>Choose Window &gt; Window Groups &gt; Register...</li>
+  <li>Enter a group name, then click Register.</li>
+</ol>
+<p>Registered groups appear in the Window Groups submenu; choose one to restore its arrangement. <kbd>⌥⇧⌘0</kbd>–<kbd>⌥⇧⌘9</kbd> are assigned in the order the groups were registered.</p>
+<ul>
+  <li>When you restore a group, the frontmost document window moves to the registered position and size. If there is no document window, a new one is created and placed there.</li>
+  <li>Only the panels that were shown when the group was registered are shown; the others are hidden.</li>
+  <li>Registering with an existing name replaces that group. To update an arrangement, register it again with the same name.</li>
+  <li>Use Manage Groups... to delete and reorder groups. The order determines which shortcut each group gets.</li>
+</ul>
+<div class="note">
+  <strong>Note</strong>
+  If your display setup has changed since the group was registered, windows are repositioned so they don’t extend off the screen.
+</div>
+
+<h2>View options</h2>
+<p>Use the View menu to change how text is displayed.</p>
+<dl>
+  <dt>Theme</dt>
+  <dd>Switch the combination of typeface, size, and colors (the theme). You create and edit themes in the Appearance pane of Settings.</dd>
+  <dt>Larger <kbd>⌘+</kbd> / Smaller <kbd>⌘-</kbd> / Reset to theme size <kbd>⇧⌘0</kbd></dt>
+  <dd>Temporarily make the text larger or smaller. This applies per window and doesn’t change the theme itself. When the insertion point is in an entry field such as the Find panel’s, the font size of that field changes instead.</dd>
+  <dt>Invisible Characters <kbd>⌥⌘I</kbd></dt>
+  <dd>Show spaces, tabs, line breaks, and other invisible characters as symbols. You can choose which symbol is used for each character in the Invisible Characters pane of Settings.</dd>
+  <dt>Tab Guides <kbd>⌥⌘T</kbd></dt>
+  <dd>Show vertical lines at tab stops.</dd>
+  <dt>Line Numbers <kbd>⌥⌘G</kbd></dt>
+  <dd>Show line numbers along the left edge of the text.</dd>
+  <dt>Line Highlight <kbd>⌥⌘B</kbd></dt>
+  <dd>Color the background of the line containing the insertion point.</dd>
+  <dt>Wrap Lines <kbd>⌥⌘L</kbd></dt>
+  <dd>Wrap lines at the width of the window.</dd>
+</dl>
+<p>Except for making text larger or smaller, these options apply to all open windows and are kept the next time you open Ukigami.</p>
+
+<h2>Going to a line</h2>
+<p>Choose Edit &gt; Find &gt; Go to Line... (<kbd>⌘J</kbd>). The character count details in the status bar open with the insertion point in the line number field. Enter a line number and press <kbd>return</kbd>, or click Go, to move to the beginning of that line.</p>
+<div class="note">
+  <strong>Note</strong>
+  Lines are counted by CR, LF, and CRLF line breaks. Line separators (LS), paragraph separators (PS), and similar characters don’t start a new line number.
+</div>
+
+<h2>Breaking undo</h2>
+<p>Characters you type in a row are undone together in one step. Choose Edit &gt; Break (<kbd>⌥⌘Z</kbd>) to end the current undo step there, so that your next edits can be undone separately.</p>
+
+<h2>Entering special characters</h2>
+<p>Use Tools &gt; Input to enter spaces and dashes that are hard to type on the keyboard. You can enter them in the text and also in entry fields such as the Find panel’s.</p>
+<dl>
+  <dt>Spaces</dt>
+  <dd>No-Break Space, En Space <kbd>⇧⌘N</kbd>, Em Space <kbd>⇧⌘M</kbd>, Zero-Width Space, and others.</dd>
+  <dt>Hyphens and dashes</dt>
+  <dd>Soft Hyphen, Non-Breaking Hyphen, En Dash <kbd>⌥⌘N</kbd>, Em Dash <kbd>⌥⌘M</kbd>, Horizontal Bar <kbd>⌥⇧⌘M</kbd>, and Box Drawings Light Horizontal.</dd>
+</dl>
+<p>Each menu item shows the character’s codepoint (such as U+00A0).</p>
+
+<h2>Automatic substitutions turned off</h2>
+<p>So that what you type isn’t changed into other characters, Ukigami turns off macOS features such as smart quotes and dashes, text replacement, and automatic spelling correction. In addition, even if “Add period with double-space” is turned on, Ukigami doesn’t enter a period.</p>
+
+<h2>Handling line break characters</h2>
+<dl>
+  <dt>Delete Line Breaks in Selection <kbd>⇧⌘-</kbd></dt>
+  <dd>Delete all line break characters in the selection (CR, LF, CRLF, vertical tab, form feed, NEL, line separator, and paragraph separator), joining it into one line.</dd>
+  <dt>Convert All Line Breaks to LF <kbd>⌥⇧⌘L</kbd></dt>
+  <dd>Convert all line break characters in the document to LF. Form feeds are replaced with empty lines.</dd>
+</dl>
+
+<h2>Sorting and reversing lines</h2>
+<p>These commands rearrange or merge, line by line, the lines touched by the selection. Even if the selection starts partway through a line, the whole line is included.</p>
+<dl>
+  <dt>Sort Selected Lines ▸ △ Ascending / ▽ Descending</dt>
+  <dd>Sort using the same rules as name order in the Finder. Numbers are compared by value, so “2” comes before “10”.</dd>
+  <dt>Reverse Selected Lines</dt>
+  <dd>Reverse the order of the lines.</dd>
+  <dt>Merge Duplicate Selected Lines</dt>
+  <dd>Merge consecutive lines that have the same contents into one line. Identical lines that are apart from each other aren’t merged.</dd>
+</dl>
+
+<div class="note">
+  <strong>Note</strong>
+  Commands with “Selected Lines” in their names work on the whole lines touched by the selection. Commands with “Selection” in their names work only on the selected characters.
+</div>
+
+<h3>Convert Selection to Kana</h3>
+<p>Replaces each word in the selection that contains kanji with its reading in hiragana.</p>
+<ul>
+  <li>Hiragana, katakana, letters and digits, symbols, spaces, and line breaks are left as they are.</li>
+  <li>Readings are estimated by macOS. Proper nouns and unusual readings may not be converted correctly, so check the result.</li>
+  <li>Words whose reading can’t be determined are left unchanged.</li>
+</ul>
+
+<h2>Saving files</h2>
+<p>The encoding and line endings used when saving are determined by the settings in the Save pane of Settings. For details, see <a href="03_encoding.html">Encodings and Line Endings</a>.</p>
+
+<h3>File name extensions</h3>
+<p>The extension you type in the save panel is used as is. You can specify any extension, such as .jsx.</p>
+<p>If you save without an extension, “.txt” is added.</p>
+<p>“Hide Extension” is off by default.</p>
+</body>
+</html>
