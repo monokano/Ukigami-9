@@ -4,6 +4,10 @@
 
 macOS用デスクトップアプリ
 
+## ダウンロード
+
+[Ukigami-900.zip](https://github.com/monokano/Ukigami-9/releases/download/9.0.0/Ukigami-900.zip)
+
 ## 用途
 
 浮紙は、DTPの作業に特化したプレーンテキストエディタです。InDesignなどでの制作時に原稿を整えたり、各種アプリから書き出したテキストを確かめたりする作業を想定しています。
