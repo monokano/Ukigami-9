@@ -6,7 +6,7 @@ macOS用デスクトップアプリ
 
 ## ダウンロード
 
-[Ukigami-900.zip](https://github.com/monokano/Ukigami-9/releases/download/9.0.0/Ukigami-900.zip)
+[Ukigami-910.zip](https://github.com/monokano/Ukigami-9/releases/download/9.1.0/Ukigami-910.zip)
 <br>[更新内容](https://github.com/monokano/Ukigami-9/releases)
 
 ## 用途
