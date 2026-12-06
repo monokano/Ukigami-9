@@ -51,6 +51,21 @@ final class UkigamiNSDocument: NSDocument, ObservableObject, NSOpenSavePanelDele
     /// FloatingWindowBinder がこの値を購読して適用する。操作は「ツール」メニュー（⇧⌘U）とタイトルバーの画鋲。
     @Published var isFloating = false
 
+    // MARK: 表示メニューの5項目（ウィンドウごと）
+    //
+    // 「表示」メニューの 不可視文字／タブ線／行番号／行ハイライト／行を折り返す は
+    // **ウィンドウ（文書）ごとの状態**（ユーザー指示 2026-12-04）。以前は UserDefaults を
+    // 全 ContentView が @AppStorage で共有していたため、1つ切り替えると全ウィンドウが変わった。
+    // - 初期値＝UserDefaults の同名キー＝環境設定「開く ▸ 表示」（ステップ409）。メニューでの
+    //   切り替えはこの文書だけを変え、初期値は**書き換えない**（ユーザー決定 2026-12-04）。
+    //   ⚠️ 408 当初は UserDefaults にも書いて「直前の切り替えを引き継ぐ」方式だった（409 で撤回）。
+    // - ファイルごとには保存しない（開き直すとその時点の UserDefaults の値で始まる）。
+    @Published var showsInvisibles = UkigamiSettings.showsInvisibles
+    @Published var showsTabGuides = UkigamiSettings.showsTabGuides
+    @Published var showsLineNumbers = UkigamiSettings.showsLineNumbers
+    @Published var showsCurrentLineHighlight = UkigamiSettings.showsCurrentLineHighlight
+    @Published var wrapsLines = UkigamiSettings.wrapsLines
+
     /// 各ウィンドウの isFloating を、そのウィンドウのレベル/タイトルバーUIへ橋渡しするバインダ
     /// （makeWindowControllers で窓ごとに1つ生成・保持）。
     private var floatingBinders: [FloatingWindowBinder] = []

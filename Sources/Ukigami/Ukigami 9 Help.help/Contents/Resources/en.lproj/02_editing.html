@@ -37,12 +37,24 @@
 </div>
 
 <h2>View options</h2>
-<p>Use the View menu to change how text is displayed.</p>
+<p>Use the View menu to change how text is displayed. The menu items are divided into three groups, and each group applies to a different scope.</p>
+
+<h3>Theme</h3>
+<p>Switch the combination of typeface, size, and colors (the theme). The selected theme applies to all open windows. You create and edit themes in the Appearance pane of Settings.</p>
+
+<h3>Text size</h3>
+<p>These apply only to the frontmost window and don’t change the theme itself.</p>
 <dl>
-  <dt>Theme</dt>
-  <dd>Switch the combination of typeface, size, and colors (the theme). You create and edit themes in the Appearance pane of Settings.</dd>
-  <dt>Larger <kbd>⌘+</kbd> / Smaller <kbd>⌘-</kbd> / Reset to theme size <kbd>⇧⌘0</kbd></dt>
-  <dd>Temporarily make the text larger or smaller. This applies per window and doesn’t change the theme itself. When the insertion point is in an entry field such as the Find panel’s, the font size of that field changes instead.</dd>
+  <dt>Larger <kbd>⌘+</kbd> / Smaller <kbd>⌘-</kbd></dt>
+  <dd>Temporarily make the text larger or smaller. The changed size isn’t saved, and new windows open at the theme’s size.</dd>
+  <dt>Reset to theme size <kbd>⇧⌘0</kbd></dt>
+  <dd>Return the text to the theme’s size.</dd>
+</dl>
+<p>When the insertion point is in an entry field such as the Find panel’s, the font size of that field changes instead of the text.</p>
+
+<h3>Invisible Characters through Wrap Lines</h3>
+<p>These apply only to the frontmost window. To set how they start in new windows, use View in the Open pane of <a href="11_settings.html">Settings</a>.</p>
+<dl>
   <dt>Invisible Characters <kbd>⌥⌘I</kbd></dt>
   <dd>Show spaces, tabs, line breaks, and other invisible characters as symbols. You can choose which symbol is used for each character in the Invisible Characters pane of Settings.</dd>
   <dt>Tab Guides <kbd>⌥⌘T</kbd></dt>
@@ -54,7 +66,6 @@
   <dt>Wrap Lines <kbd>⌥⌘L</kbd></dt>
   <dd>Wrap lines at the width of the window.</dd>
 </dl>
-<p>Except for making text larger or smaller, these options apply to all open windows and are kept the next time you open Ukigami.</p>
 
 <h2>Going to a line</h2>
 <p>Choose Edit &gt; Find &gt; Go to Line... (<kbd>⌘J</kbd>). The character count details in the status bar open with the insertion point in the line number field. Enter a line number and press <kbd>return</kbd>, or click Go, to move to the beginning of that line.</p>

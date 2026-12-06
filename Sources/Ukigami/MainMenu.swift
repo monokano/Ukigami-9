@@ -683,24 +683,35 @@ final class MenuActions: NSObject {
         document.fontZoom = newEffective - base
     }
 
+    // 表示メニューの5項目は**ウィンドウごと**（2026-12-04 ユーザー指示・ステップ408）。最前面の文書の
+    // 値だけを切り替える。新規ウィンドウの初期値は環境設定「開く ▸ 表示」で決め、メニューでは
+    // **書き換えない**（ステップ409 でユーザー決定。408 当初は UserDefaults にも書いて引き継いでいた）。
+    // 文書ウィンドウが無いときは validateMenuItem でグレーアウト。
+
     @objc func toggleInvisibles(_ sender: Any?) {
-        toggleDefault(UkigamiSettings.Key.showsInvisibles)
+        toggleDocumentView(\.showsInvisibles)
     }
 
     @objc func toggleTabGuides(_ sender: Any?) {
-        toggleDefault(UkigamiSettings.Key.showsTabGuides)
+        toggleDocumentView(\.showsTabGuides)
     }
 
     @objc func toggleLineNumbers(_ sender: Any?) {
-        toggleDefault(UkigamiSettings.Key.showsLineNumbers)
+        toggleDocumentView(\.showsLineNumbers)
     }
 
     @objc func toggleCurrentLineHighlight(_ sender: Any?) {
-        toggleDefault(UkigamiSettings.Key.showsCurrentLineHighlight)
+        toggleDocumentView(\.showsCurrentLineHighlight)
     }
 
     @objc func toggleWrapLines(_ sender: Any?) {
-        toggleDefault(UkigamiSettings.Key.wrapsLines)
+        toggleDocumentView(\.wrapsLines)
+    }
+
+    /// 最前面の文書の表示状態を反転する（UserDefaults＝新規ウィンドウの初期値は変えない）。
+    private func toggleDocumentView(_ keyPath: ReferenceWritableKeyPath<UkigamiNSDocument, Bool>) {
+        guard let document = currentDocument else { NSSound.beep(); return }
+        document[keyPath: keyPath].toggle()
     }
 
     @objc func toggleNonContiguousLayout(_ sender: Any?) {
@@ -1067,23 +1078,24 @@ extension MenuActions: NSMenuItemValidation {
             guard let document = currentDocument else { return false }
             return document.fontZoom != 0
         case #selector(toggleInvisibles(_:)):
-            menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.showsInvisibles) ? .on : .off
-            return true
+            // 表示5項目はウィンドウごと＝最前面の文書の状態を映す。文書ウィンドウが無ければグレーアウト。
+            menuItem.state = (currentDocument?.showsInvisibles ?? false) ? .on : .off
+            return currentDocument != nil
         case #selector(toggleWarnClipboardWhitespace(_:)):
             menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.warnClipboardWhitespace) ? .on : .off
             return true
         case #selector(toggleTabGuides(_:)):
-            menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.showsTabGuides) ? .on : .off
-            return true
+            menuItem.state = (currentDocument?.showsTabGuides ?? false) ? .on : .off
+            return currentDocument != nil
         case #selector(toggleLineNumbers(_:)):
-            menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.showsLineNumbers) ? .on : .off
-            return true
+            menuItem.state = (currentDocument?.showsLineNumbers ?? false) ? .on : .off
+            return currentDocument != nil
         case #selector(toggleCurrentLineHighlight(_:)):
-            menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.showsCurrentLineHighlight) ? .on : .off
-            return true
+            menuItem.state = (currentDocument?.showsCurrentLineHighlight ?? false) ? .on : .off
+            return currentDocument != nil
         case #selector(toggleWrapLines(_:)):
-            menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.wrapsLines) ? .on : .off
-            return true
+            menuItem.state = (currentDocument?.wrapsLines ?? false) ? .on : .off
+            return currentDocument != nil
         case #selector(toggleNonContiguousLayout(_:)):
             menuItem.state = defaults.bool(forKey: UkigamiSettings.Key.allowsNonContiguousLayout) ? .on : .off
             return true

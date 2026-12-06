@@ -5358,6 +5358,17 @@
         }
       }
     },
+    "Settings used when a window opens. You can change them for each window from the View menu." : {
+      "comment" : "Settings > Open > View: caption under the initial display toggles",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを開いたときのデフォルトの表示設定です。開いたあとは「表示」メニューでウインドウごとに切り替えられます。"
+          }
+        }
+      }
+    },
     "Settings…" : {
       "localizations" : {
         "ja" : {

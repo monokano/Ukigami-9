@@ -107,6 +107,13 @@ struct OpenSettingsView: View {
     @AppStorage(UkigamiSettings.Key.checkupOnOpen)       private var checkupOnOpen = false
     @AppStorage(UkigamiSettings.Key.checkupOnOpenListID)   private var checkupListID = ""
     @AppStorage(UkigamiSettings.Key.checkupOnOpenListName) private var checkupListName = ""
+    // 「表示」グループ＝表示メニュー5項目の**新規ウインドウの初期値**（ステップ409・2026-12-04）。
+    // メニューでの切り替えはウインドウごとで、ここは書き換えない（ユーザー決定）。
+    @AppStorage(UkigamiSettings.Key.showsInvisibles)    private var showsInvisibles = false
+    @AppStorage(UkigamiSettings.Key.showsTabGuides)     private var showsTabGuides = false
+    @AppStorage(UkigamiSettings.Key.showsLineNumbers)   private var showsLineNumbers = true
+    @AppStorage(UkigamiSettings.Key.showsCurrentLineHighlight) private var showsCurrentLineHighlight = true
+    @AppStorage(UkigamiSettings.Key.wrapsLines)         private var wrapsLines = true
 
     /// ポップアップの選択肢のうち**実在するチェックリスト**（＋指定が削除済みならその1つ）。
     /// 先頭の「選択中のチェックリスト」（id 空文字）は**別の `Section`** で固定表示する
@@ -152,6 +159,17 @@ struct OpenSettingsView: View {
                 }
                 .disabled(!checkupOnOpen)
                 Text("Checks the whole document when a file is opened, and shows the checkup panel if any specific character is found.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            // 表示メニュー5項目の初期値（ステップ409）。見出し・項目名は表示メニューと同じキー＝用語を割らない。
+            Section("View") {
+                Toggle("Invisible Characters", isOn: $showsInvisibles)
+                Toggle("Tab Guides", isOn: $showsTabGuides)
+                Toggle("Line Numbers", isOn: $showsLineNumbers)
+                Toggle("Line Highlight", isOn: $showsCurrentLineHighlight)
+                Toggle("Wrap Lines", isOn: $wrapsLines)
+                Text("Settings used when a window opens. You can change them for each window from the View menu.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }

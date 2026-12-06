@@ -47,14 +47,8 @@ struct ContentView: View {
     // 保存エンコーディング（resolvedSaveEncoding はこの設定を UserDefaults から直接読む）の表示を追従させる。
     @AppStorage(UkigamiSettings.Key.saveNonUnicodeAsUTF8) private var saveNonUnicodeAsUTF8 = true
 
-    // 不可視文字・タブ線の表示トグル（表示メニュー・環境設定から切り替え）を監視する。
-    @AppStorage(UkigamiSettings.Key.showsInvisibles)    private var showsInvisibles = false
-    @AppStorage(UkigamiSettings.Key.showsTabGuides)     private var showsTabGuides = false
-    @AppStorage(UkigamiSettings.Key.showsLineNumbers)   private var showsLineNumbers = true
-    /// 現在行ハイライト（本文の背景帯。表示メニュー・既定 ON）。
-    @AppStorage(UkigamiSettings.Key.showsCurrentLineHighlight) private var showsCurrentLineHighlight = true
-    /// 本文の折り返し（表示メニュー・既定 ON）。OFF で折り返さず横スクロールになる。
-    @AppStorage(UkigamiSettings.Key.wrapsLines)         private var wrapsLines = true
+    // 不可視文字／タブ線／行番号／行ハイライト／行を折り返す は**ウィンドウごとの状態**＝
+    // document（UkigamiNSDocument）の @Published を見る（2026-12-04 までは @AppStorage で全ウィンドウ共有だった）。
     /// Noncontiguous Layout（大きなファイル向けの遅延レイアウト。表示メニューで ⌥ 表示・既定 ON）。
     @AppStorage(UkigamiSettings.Key.allowsNonContiguousLayout) private var allowsNonContiguousLayout = true
 
@@ -85,10 +79,11 @@ struct ContentView: View {
         VStack(spacing: 0) {
             UkigamiTextView(text: textBinding, theme: effectiveTheme,
                             textLoadID: document.model.loadID,
-                            showsInvisibles: showsInvisibles, showsTabGuides: showsTabGuides,
-                            showsLineNumbers: showsLineNumbers,
-                            showsCurrentLineHighlight: showsCurrentLineHighlight,
-                            wrapsLines: wrapsLines,
+                            showsInvisibles: document.showsInvisibles,
+                            showsTabGuides: document.showsTabGuides,
+                            showsLineNumbers: document.showsLineNumbers,
+                            showsCurrentLineHighlight: document.showsCurrentLineHighlight,
+                            wrapsLines: document.wrapsLines,
                             allowsNonContiguousLayout: allowsNonContiguousLayout,
                             copyOnSelect: document.copyOnSelect,
                             isFloating: document.isFloating,

@@ -95,15 +95,24 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     // MARK: - Dock メニュー
 
-    /// Dock アイコンの右クリックメニューに「ヘルプ」を出す（SPAi・DTP Zipper と同形式）。
+    /// Dock アイコンの右クリックメニューに「設定…」「ヘルプ」を出す（ヘルプは SPAi・DTP Zipper と同形式）。
     /// 「終了」やウインドウ一覧は OS が自動で付けるので、ここでは足さない。
     func applicationDockMenu(_ sender: NSApplication) -> NSMenu? {
         let menu = NSMenu()
+        let settings = NSMenuItem(title: String(localized: "Settings…"),
+                                  action: #selector(dockSettingsClicked(_:)), keyEquivalent: "")
+        settings.target = self
+        menu.addItem(settings)
         let help = NSMenuItem(title: String(localized: "Help"),
                               action: #selector(dockHelpClicked(_:)), keyEquivalent: "")
         help.target = self
         menu.addItem(help)
         return menu
+    }
+
+    /// アプリメニューの「設定…」と同じ処理（show() がアプリの前面化も行う）。
+    @objc private func dockSettingsClicked(_ sender: Any?) {
+        SettingsWindowController.show()
     }
 
     /// ヘルプウインドウのタイトルはヘルプメニューの項目名（「浮紙９ヘルプ」）に揃える。
